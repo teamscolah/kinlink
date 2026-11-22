@@ -1,0 +1,71 @@
+# Akan and Ewe day names are listed Sunday first: a child's day name follows the weekday of birth.
+places:
+  - region: Greater Accra
+    district: Kpone-Katamanso
+    villages: [Kpone, Kakasunanka, Appolonia, Zenu]
+    peoples: {ga: 0.5, akan: 0.3, ewe: 0.2}
+  - region: Ashanti
+    district: Ejisu
+    villages: [Ejisu, Besease, Onwe, Kwamo]
+    peoples: {akan: 0.9, northern: 0.1}
+  - region: Northern
+    district: Tolon
+    villages: [Tolon, Nyankpala, Wantugu, Kpendua]
+    peoples: {northern: 1.0}
+  - region: Volta
+    district: Ho
+    villages: [Sokode, Klefe, Akrofu, Hodzo]
+    peoples: {ewe: 0.9, akan: 0.1}
+  - region: Central
+    district: Cape Coast
+    villages: [Abura, Ekon, Kakumdo, Amamoma]
+    peoples: {akan: 0.95, ewe: 0.05}
+
+christian_names:
+  male: [Emmanuel, Samuel, Joseph, Daniel, Ebenezer, Isaac, Kingsley, Prince, Richard, Francis]
+  female: [Grace, Comfort, Mercy, Patience, Gifty, Esther, Elizabeth, Vida, Joyce, Linda]
+
+peoples:
+  akan:
+    day_names:
+      male: [Kwasi, Kwadwo, Kwabena, Kwaku, Yaw, Kofi, Kwame]
+      female: [Akosua, Adwoa, Abena, Akua, Yaa, Afua, Ama]
+    surnames: [Mensah, Owusu, Boateng, Asante, Osei, Agyeman, Appiah, Darko, Amoah, Frimpong,
+               Ofori, Adjei, Danso, Yeboah, Kusi, Ansah, Acheampong, Gyamfi, Opoku, Sarpong,
+               Antwi, Bonsu, Nkrumah, Badu]
+  ewe:
+    day_names:
+      male: [Kossi, Kodzo, Komla, Kwaku, Yawo, Kofi, Kwami]
+      female: [Akossiwa, Adzo, Abla, Aku, Yawa, Afi, Ama]
+    surnames: [Agbeko, Kpodo, Amegashie, Dzokoto, Tsikata, Gbedemah, Ahiable, Agbenyega,
+               Fiadzigbey, Kumah, Adzah, Ametefe]
+  ga:
+    given:
+      male: [Nii Armah, Nii Lante, Nii Odoi, Nii Ayi, Nii Kwei]
+      female: [Naa Adjeley, Naa Dedei, Naa Ayeley, Naa Kai, Naa Okailey]
+    surnames: [Tetteh, Quaye, Lartey, Addo, Quarshie, Ashong, Lamptey, Odoi, Aryee, Kotey, Okine]
+  northern:
+    given:
+      male: [Mohammed, Ibrahim, Alhassan, Issah, Abdul, Zakaria, Abubakar, Fuseini, Yakubu, Seidu]
+      female: [Fatima, Ayishetu, Mariama, Rahinatu, Ramatu, Hawa, Salamatu, Memuna, Zenabu, Amina]
+    surnames: [Mahama, Alhassan, Fuseini, Issah, Abubakar, Yakubu, Seidu, Iddrisu, Salifu,
+               Sulemana, Haruna]
+
+phone_prefixes: ["24", "54", "55", "59", "20", "50", "26", "27", "57"]
+
+programmes:
+  - code: CT
+    name: Cash transfer
+    date_format: "%d/%m/%Y"
+    phone_style: local
+    name_case: title
+  - code: SF
+    name: School feeding
+    date_format: "%Y-%m-%d"
+    phone_style: international
+    name_case: upper
+  - code: NG
+    name: NGO nutrition
+    date_format: "%d-%b-%y"
+    phone_style: spreadsheet
+    name_case: mixed

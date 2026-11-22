@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% block title %}{{ pair.id_l }} and {{ pair.id_r }}{% endblock %}
+{% block content %}
+<p class="back"><a href="/queue/{{ view.value }}">← Back to the list</a></p>
+<div class="pair-head">
+  <h1>{{ '%.1f'|format(pair.probability * 100) }}% likely the same person</h1>
+  {% if pair.decision %}<span class="decision {{ pair.decision.value }}">Decided: {{ pair.decision.value }}</span>{% endif %}
+</div>
+<div class="grid">
+  <section>
+    <table class="compare">
+      <thead><tr><th></th><th>{{ pair.id_l }}</th><th>{{ pair.id_r }}</th></tr></thead>
+      <tbody>
+      {% for column in columns %}
+        {% set a = left.get(column) %}{% set b = right.get(column) %}
+        {% if a or b %}
+        <tr class="{{ 'differs' if (a or '')|lower|trim != (b or '')|lower|trim }}">
+          <th>{{ 'file' if column == '_file' else column }}</th><td>{{ a or '—' }}</td><td>{{ b or '—' }}</td>
+        </tr>
+        {% endif %}
+      {% endfor %}
+      </tbody>
+    </table>
+    <p class="hint">Highlighted rows are written differently in the two records.</p>
+  </section>
+  <section>
+    <h2>Why</h2>
+    <ul class="weights">
+    {% for name, score in pair.fields.items() %}
+      <li>
+        <span class="field">{{ name }}</span>
+        <span class="level">{{ score.level }}</span>
+        <span class="meter"><i class="{{ 'up' if score.weight >= 0 else 'down' }}" style="width: {{ [score.weight|abs * 6, 100]|min }}%"></i></span>
+        <span class="num">{{ '%+.1f'|format(score.weight) }}</span>
+      </li>
+    {% endfor %}
+    </ul>
+    <p class="hint">Bars show how much each field moved the score. Missing values count for nothing.</p>
+  </section>
+</div>
+{% if cluster %}
+<section class="cluster">
+  <h2>Linked to {{ cluster|length }} records in total</h2>
+  <table class="list">
+    <thead><tr><th>Record</th>{% for c in columns if c != '_file' %}<th>{{ c }}</th>{% endfor %}</tr></thead>
+    <tbody>{% for record_id, data in cluster %}<tr><td>{{ record_id }}</td>{% for c in columns if c != '_file' %}<td>{{ data.get(c) or '' }}</td>{% endfor %}</tr>{% endfor %}</tbody>
+  </table>
+</section>
+{% endif %}
+<form class="decide" method="post" action="/pairs/{{ pair.id_l }}/{{ pair.id_r }}">
+  <input type="hidden" name="view" value="{{ view.value }}">
+  <input type="text" name="note" placeholder="Note (optional)" value="{{ pair.note or '' }}">
+  <button name="decision" value="same" class="same">Same person</button>
+  <button name="decision" value="different" class="different">Not the same</button>
+  <button name="decision" value="unsure" class="unsure">Unsure</button>
+</form>
+{% endblock %}

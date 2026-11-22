@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block title %}{{ upload.original_name }}{% endblock %}
+{% block content %}
+<p class="back"><a href="/uploads">← Uploaded files</a></p>
+<h1>{{ upload.original_name }}</h1>
+<ul class="facts">
+  <li><b>{{ '{:,}'.format(csv.records|length) }}</b> rows</li>
+  <li>Encoding <b>{{ csv.encoding }}</b></li>
+  <li>Separator <b>{{ {',': 'comma', ';': 'semicolon', '\t': 'tab', '|': 'pipe'}.get(csv.delimiter, csv.delimiter) }}</b></li>
+  <li><b>{{ csv.problems|length }}</b> row{{ "" if csv.problems|length == 1 else "s" }} could not be read</li>
+</ul>
+{% if csv.problems %}<details class="notice"><summary>Rows that could not be read</summary><ul>{% for p in csv.problems[:100] %}<li>{{ p }}</li>{% endfor %}</ul></details>{% endif %}
+<h2>First rows</h2>
+<div class="scroll">
+<table class="list preview">
+  <thead><tr>{% for h in csv.headers %}<th>{{ h }}</th>{% endfor %}</tr></thead>
+  <tbody>{% for row in preview %}<tr>{% for h in csv.headers %}<td>{{ row[h] }}</td>{% endfor %}</tr>{% endfor %}</tbody>
+</table>
+</div>
+<h2>Match the columns</h2>
+<p class="hint">Pick the column in this file that holds each value. We remember the choice for files with the same columns.</p>
+<form method="post" action="/uploads/{{ upload.id }}" class="mapping">
+  {% for column in expected %}
+  <label><span>{{ column }}</span>
+    <select name="map__{{ column }}" required>
+      <option value="">Choose a column</option>
+      {% for h in csv.headers %}<option value="{{ h }}" {{ 'selected' if mapping.get(column) == h }}>{{ h }}</option>{% endfor %}
+    </select>
+  </label>
+  {% endfor %}
+  <label class="check"><input type="checkbox" name="run_now" value="1" checked> Run now</label>
+  <button class="primary">Save</button>
+</form>
+{% endblock %}

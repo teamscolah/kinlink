@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}{{ view.value|capitalize }}{% endblock %}
+{% block content %}
+<div class="tabs">
+  <a href="/queue/review" class="{{ 'on' if view.value == 'review' }}">To review <b>{{ counts['review'] }}</b></a>
+  <a href="/queue/auto" class="{{ 'on' if view.value == 'auto' }}">Auto-matched <b>{{ counts['auto'] }}</b></a>
+  <a href="/queue/decided" class="{{ 'on' if view.value == 'decided' }}">Decided <b>{{ counts['decided'] }}</b></a>
+</div>
+{% if not result.pairs %}
+  <p class="empty">Nothing here. {% if view.value == 'review' %}Start a run from <a href="/runs">Runs</a> or check the auto-matched pairs.{% endif %}</p>
+{% else %}
+<table class="list">
+  <thead><tr><th>Match</th><th>Record</th><th>Record</th><th>Why</th>{% if view.value == 'decided' %}<th>Decision</th>{% endif %}</tr></thead>
+  <tbody>
+  {% for pair in result.pairs %}
+    {% set left = records.get(pair.id_l, {}) %}{% set right = records.get(pair.id_r, {}) %}
+    <tr onclick="location.href='/pairs/{{ pair.id_l }}/{{ pair.id_r }}?view={{ view.value }}'">
+      <td class="score">{{ '%.1f'|format(pair.probability * 100) }}%</td>
+      <td><a href="/pairs/{{ pair.id_l }}/{{ pair.id_r }}?view={{ view.value }}">{% for c in summary_columns %}{{ left.get(c) or '' }} {% endfor %}</a><small>{{ pair.id_l }}</small></td>
+      <td>{% for c in summary_columns %}{{ right.get(c) or '' }} {% endfor %}<small>{{ pair.id_r }}</small></td>
+      <td class="why">{% for name, score in pair.fields.items() if score.level != 'missing' %}<span class="chip {{ 'up' if score.weight > 0 else 'down' }}">{{ name }}: {{ score.level }}</span>{% endfor %}</td>
+      {% if view.value == 'decided' %}<td><span class="decision {{ pair.decision.value }}">{{ pair.decision.value }}</span></td>{% endif %}
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% if pages > 1 %}
+<p class="pager">
+  {% if page_number > 1 %}<a href="?page_number={{ page_number - 1 }}">← Previous</a>{% endif %}
+  Page {{ page_number }} of {{ pages }}
+  {% if page_number < pages %}<a href="?page_number={{ page_number + 1 }}">Next →</a>{% endif %}
+</p>
+{% endif %}
+{% endif %}
+{% endblock %}

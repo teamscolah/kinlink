@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Upload CSV{% endblock %}
+{% block content %}
+<h1>Upload a CSV file</h1>
+{% if error == 'too_large' %}<p class="notice error">That file is over 200 MB.</p>{% elif error == 'empty' %}<p class="notice error">That file is empty.</p>{% endif %}
+<form class="upload" method="post" action="/uploads" enctype="multipart/form-data">
+  <input type="file" name="file" accept=".csv,text/csv" required>
+  <button class="primary">Upload</button>
+</form>
+<p class="hint">Files exported from Excel are fine: the encoding and separator are detected for you. Uploaded files stay on this server.</p>
+{% if uploads %}
+<h2>Uploaded files</h2>
+<table class="list">
+  <thead><tr><th>File</th><th>Uploaded</th><th>Columns</th><th></th></tr></thead>
+  <tbody>
+  {% for upload in uploads %}
+    <tr>
+      <td><a href="/uploads/{{ upload.id }}">{{ upload.original_name }}</a></td>
+      <td>{{ upload.uploaded_at[:16].replace('T', ' ') }}</td>
+      <td>{% if upload.mapping %}<span class="status finished">mapped</span>{% else %}<span class="status running">needs mapping</span>{% endif %}</td>
+      <td><form method="post" action="/uploads/{{ upload.id }}/delete"><button class="link">Delete</button></form></td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endif %}
+{% endblock %}

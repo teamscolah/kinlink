@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block title %}Runs{% endblock %}
+{% block content %}
+<div class="pair-head">
+  <h1>Runs</h1>
+  <form method="post" action="/runs"><button class="primary">Run now</button></form>
+</div>
+{% if busy %}<p class="notice">A run is already in progress.</p>{% endif %}
+{% if runs and runs[0].status == 'running' %}<p class="notice">Run {{ runs[0].id }} is in progress. Refresh to see when it finishes.</p>{% endif %}
+{% if not runs %}<p class="empty">No runs yet.</p>{% else %}
+<table class="list">
+  <thead><tr><th>Run</th><th>Started</th><th>Took</th><th>Status</th><th>Records</th><th>Pairs found</th><th>Problems</th></tr></thead>
+  <tbody>
+  {% for run in runs %}
+    <tr>
+      <td>{{ run.id }}</td>
+      <td>{{ run.started_at.strftime('%d %b %Y %H:%M') }}</td>
+      <td>{% if run.finished_at %}{{ (run.finished_at - run.started_at).total_seconds()|round(1) }} s{% endif %}</td>
+      <td><span class="status {{ run.status }}">{{ run.status }}</span>{% if run.error %}<small>{{ run.error }}</small>{% endif %}</td>
+      <td>{{ '{:,}'.format(run.records) if run.records is not none else '' }}</td>
+      <td>{{ '{:,}'.format(run.pairs) if run.pairs is not none else '' }}</td>
+      <td>{% if run.problems %}<details><summary>{{ run.problems|length }}</summary><ul>{% for p in run.problems %}<li>{{ p }}</li>{% endfor %}</ul></details>{% endif %}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endif %}
+{% endblock %}

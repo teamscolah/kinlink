@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Kinlink{% endblock %} · {{ project.name }}</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap bar">
+      <a class="brand" href="/">kinlink <span>{{ project.name }}</span></a>
+      <nav>
+        <a href="/queue/review">Review</a>
+        <a href="/queue/auto">Auto-matched</a>
+        <a href="/queue/decided">Decided</a>
+        <a href="/runs">Runs</a>
+        {% if accepts_uploads %}<a href="/uploads">Upload CSV</a>{% endif %}
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">{% block content %}{% endblock %}</main>
+</body>
+</html>
