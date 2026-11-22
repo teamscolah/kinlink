@@ -1,0 +1,45 @@
+{
+  "fields": [
+    {
+      "name": "name",
+      "type": "person_name",
+      "from": [
+        "first_name",
+        "other_names",
+        "surname"
+      ],
+      "languages": [
+        "ak",
+        "ha",
+        "en"
+      ]
+    },
+    {
+      "name": "birth",
+      "type": "birth_date",
+      "from": "date_of_birth",
+      "formats": [
+        "%d/%m/%Y",
+        "%Y-%m-%d",
+        "%d-%b-%y"
+      ]
+    },
+    {
+      "name": "phone",
+      "type": "phone",
+      "from": "phone",
+      "country_code": "233"
+    },
+    {
+      "name": "ghana_card",
+      "type": "identifier",
+      "from": "ghana_card",
+      "match": "exact"
+    },
+    {
+      "name": "village",
+      "type": "category",
+      "from": "village"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+{"event": "started", "contract": 1, "version": "0.2.0"}
+{"event": "reading", "records": 91}
+{"event": "error", "code": 2, "message": "No blocking rule fits within the memory limit of 64MB."}

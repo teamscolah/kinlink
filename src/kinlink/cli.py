@@ -2,14 +2,16 @@ from __future__ import annotations
 
 import argparse
 import sys
+from dataclasses import replace
 from pathlib import Path
 
 import uvicorn
 
-from kinlink.config import ConfigError
+from kinlink.config import ConfigError, Thresholds
 from kinlink.evaluate import evaluate
 from kinlink.sources import SourceError
 from kinlink.store import QueueView
+from kinlink.stream import StreamOptions, run
 from kinlink.synthetic.ghana import generate
 from kinlink.web.app import create_app
 from kinlink.workspace import Workspace
@@ -36,8 +38,22 @@ def _parser() -> argparse.ArgumentParser:
     command.add_argument("--out", type=Path, required=True)
     command.set_defaults(handler=_generate)
 
-    command = commands.add_parser("link", help="read the source and find duplicates")
-    command.add_argument("config", type=Path)
+    command = commands.add_parser(
+        "link",
+        help="find duplicates: from a project file, or streaming with --profile",
+        description="Give a project file, or --profile with --input and --output to stream "
+        "records in and pairs out (docs/cli-contract.md).",
+    )
+    command.add_argument("config", type=Path, nargs="?")
+    command.add_argument("--profile", type=Path)
+    command.add_argument("--input", help="CSV file, or - for standard input")
+    command.add_argument("--output", help="pairs file, or - for standard output")
+    command.add_argument("--events", help="stderr, or a file for progress events")
+    command.add_argument("--threshold", type=float, help="lowest match probability kept")
+    command.add_argument("--auto-match", type=float, help="probability matched without review")
+    command.add_argument("--memory-limit", help="e.g. 800MB or 2GB")
+    command.add_argument("--threads", type=int)
+    command.add_argument("--temp-dir")
     command.set_defaults(handler=_link)
 
     command = commands.add_parser("evaluate", help="score the last run against known answers")
@@ -62,7 +78,22 @@ def _generate(args: argparse.Namespace) -> int:
 
 
 def _link(args: argparse.Namespace) -> int:
+    if args.profile:
+        return _stream(args)
+    if args.config is None:
+        raise ConfigError("give a project file, or --profile with --input and --output")
     workspace = Workspace.open(args.config)
+    if args.threshold is not None or args.auto_match is not None:
+        current = workspace.project.thresholds
+        thresholds = Thresholds(
+            auto_match=current.auto_match if args.auto_match is None else args.auto_match,
+            review=current.review if args.threshold is None else args.threshold,
+        )
+        workspace.project = replace(workspace.project, thresholds=thresholds)
+    if args.memory_limit is not None:
+        workspace.project = replace(workspace.project, memory_limit=args.memory_limit)
+    if args.threads is not None:
+        workspace.project = replace(workspace.project, threads=args.threads)
     run_id = workspace.run()
     run = workspace.store.runs()[0]
     thresholds = workspace.project.thresholds
@@ -75,6 +106,24 @@ def _link(args: argparse.Namespace) -> int:
     for problem in run.problems:
         print(f"  ! {problem}")
     return 0
+
+
+def _stream(args: argparse.Namespace) -> int:
+    if args.config is not None or not args.input or not args.output:
+        raise ConfigError("--profile needs --input and --output, and no project file")
+    return run(
+        StreamOptions(
+            profile=args.profile,
+            input=args.input,
+            output=args.output,
+            events=args.events,
+            threshold=0.80 if args.threshold is None else args.threshold,
+            auto_match=0.99 if args.auto_match is None else args.auto_match,
+            memory_limit=args.memory_limit,
+            threads=args.threads,
+            temp_dir=args.temp_dir,
+        )
+    )
 
 
 def _evaluate(args: argparse.Namespace) -> int:

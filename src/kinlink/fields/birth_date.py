@@ -44,6 +44,7 @@ def parse_age(value: object) -> int | None:
 
 @dataclass(frozen=True)
 class BirthDate:
+    needs_population = True
     name: str
     date_column: str
     age_column: str | None
@@ -113,16 +114,17 @@ class BirthDate:
 
         return build_comparison(
             self.name,
+            "birth_date",
             self._year,
             [
-                (cll.ExactMatchLevel(self._date), "same date"),
-                (cll.ExactMatchLevel(self._year), "same year"),
-                (year_gap(1), "within a year"),
-                (year_gap(2), "within two years"),
-                (year_gap(10), "3 to 10 years apart"),
+                (cll.ExactMatchLevel(self._date), "same date", "same_date"),
+                (cll.ExactMatchLevel(self._year), "same year", "same_year"),
+                (year_gap(1), "within a year", "within_1_year"),
+                (year_gap(2), "within two years", "within_2_years"),
+                (year_gap(10), "3 to 10 years apart", "within_10_years"),
             ],
-            else_label="more than 10 years apart",
+            otherwise=("more than 10 years apart", "more_than_10_years"),
         )
 
     def blocking_keys(self) -> list[BlockingKey]:
-        return [BlockingKey(self._year, Strength.COARSE)]
+        return [BlockingKey(self._year, Strength.COARSE, finer=self._date)]

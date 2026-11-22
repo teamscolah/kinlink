@@ -4,7 +4,7 @@ Find the same person across social protection programmes, even when every progra
 
 A household enrolled in a cash transfer, a school-feeding scheme and an NGO nutrition programme shows up three times, spelled three ways: `Akosua Mensah, 14/03/1978, 0244 555 018`, `MENSAH AKOSUA, 1978-03-14, +233 24 455 5018`, `akos mensa, age 46`. Kinlink reads each programme's data where it already lives, works out which records are the same person, explains why, and gives reviewers a page to confirm or reject each match.
 
-> **Status: prototype.** It works end to end on realistic synthetic data. It has not yet been used on a real registry. See [Limits](#limits) before you rely on it.
+> **Status: 0.0.1, the first release.** It works end to end on realistic synthetic data. It has not yet been used on a real registry. See [Limits](#limits) before you rely on it.
 
 ## What it does
 
@@ -20,29 +20,63 @@ A household enrolled in a cash transfer, a school-feeding scheme and an NGO nutr
 
 ## Quick start
 
+The [three-programmes example](examples/three-programmes) has three CSV files, one per programme, ready to link.
+
+**With Docker**, nothing else to install:
+
 ```bash
-pip install -e .
-kinlink generate --people 10000 --out examples/ghana/records.csv
-kinlink link examples/ghana/kinlink.yaml
-kinlink evaluate examples/ghana/kinlink.yaml --truth-column true_person_id
-kinlink serve examples/ghana/kinlink.yaml
+cd examples/three-programmes
+docker run --rm --user "$(id -u):$(id -g)" -v "$PWD:/work" ghcr.io/teamscolah/kinlink:0.0.1 link kinlink.yaml
+docker run --rm --user "$(id -u):$(id -g)" -v "$PWD:/work" ghcr.io/teamscolah/kinlink:0.0.1 evaluate kinlink.yaml --truth-column true_person_id
+docker run --rm --user "$(id -u):$(id -g)" -v "$PWD:/work" -p 127.0.0.1:8000:8000 ghcr.io/teamscolah/kinlink:0.0.1 serve kinlink.yaml --host 0.0.0.0
 ```
 
-Then open <http://127.0.0.1:8000>.
+**With Python 3.11 or newer:**
 
-`generate` writes synthetic Ghanaian records from three programmes. People have Akan, Ewe, Ga and northern names, real day-name conventions, shared household phones, and the errors real registries have. A `true_person_id` column records the right answer, so `evaluate` can score the result.
+```bash
+pip install "kinlink @ git+https://github.com/teamscolah/kinlink@v0.0.1"
+cd examples/three-programmes
+kinlink link kinlink.yaml
+kinlink evaluate kinlink.yaml --truth-column true_person_id
+kinlink serve kinlink.yaml
+```
+
+Then open <http://127.0.0.1:8000>. Reading from MySQL or MongoDB needs their drivers: `pip install "kinlink[mysql,mongodb] @ git+…"`. The Docker image includes both.
+
+To try a bigger set, `kinlink generate --people 10000 --out examples/ghana/records.csv` writes synthetic Ghanaian records from three programmes, and `examples/ghana/kinlink.yaml` links them. People have Akan, Ewe, Ga and northern names, real day-name conventions, shared household phones, and the errors real registries have. A `true_person_id` column records the right answer, so `evaluate` can score the result.
 
 ## Results on synthetic data
 
-10,000 people across three programmes, 13,717 records and 4,468 true duplicate pairs (`--seed 7`). Ages are worked out from the day you run `generate`, so expect small differences:
+Synthetic Ghanaian records from three programmes (`--seed 7`), linked with the example project and `memory_limit: 600MB` on a laptop (Apple Silicon, one run per size). Ages are worked out from the day you run, so expect small differences:
 
-| Method | Pairs flagged | Precision | Recall |
-|---|---:|---:|---:|
-| Exact match on cleaned name and date of birth | 1,273 | 99.4% | 28.3% |
-| Kinlink, auto-match (≥ 0.99) | 3,850 | 95.2% | 82.1% |
-| Kinlink, auto-match + review (≥ 0.80) | 5,166 | 79.1% | 91.5% |
+| Records | True pairs | Time | Peak memory | Auto-match precision | Auto-match recall | With review: precision | With review: recall | Exact match recall |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1,374 | 456 | 1.1 s | 235 MB | 94.8% | 79.2% | 80.3% | 93.0% | 27.6% |
+| 13,717 | 4,468 | 2.7 s | 440 MB | 95.2% | 82.2% | 78.9% | 91.5% | 28.3% |
+| 137,972 | 45,978 | 12.2 s | 1,095 MB | 96.5% | 78.3% | 88.3% | 83.9% | 27.8% |
+| 1,007,926 | 336,482 | 141.3 s | 3,656 MB | 95.1% | 73.6% | 79.8% | 81.4% | 27.7% |
 
-Linking takes about 5 seconds on a laptop. Most of the remaining mistakes involve two people in the same household: siblings with the same day name and the same caregiver phone, born a year or two apart. Those land in the review queue rather than being matched automatically.
+Peak memory is the whole benchmark process, which also generates the records and scores the result; the link alone, run through `kinlink-runner` in a 1.5 GB container, peaked at 1.04 GB for 1,007,926 records. Recall falls with size because more different people share a village, a birth year and a similar name, so pairs without a matching phone, ID or full birth date score lower (see [Limits](#limits)).
+
+"Exact match" is matching on cleaned name and date of birth, for comparison. Most of the remaining mistakes involve two people in the same household: siblings with the same day name and the same caregiver phone, born a year or two apart. Those land in the review queue rather than being matched automatically.
+
+Run `python benchmarks/run.py --people 1000 10000 100000 730000 --memory-limit 600MB` to reproduce these.
+
+## Using Kinlink from another program
+
+Kinlink can also run without a project file, for programs that hand it records and read back pairs. Records go in as CSV, pairs and progress come out as JSON lines, and nothing is kept:
+
+```bash
+kinlink link --profile profile.json --input records.csv --output pairs.jsonl --events stderr
+```
+
+`kinlink-runner` offers the same run over HTTP for a program that runs Kinlink in a container beside it:
+
+```bash
+docker run --rm -p 127.0.0.1:8000:8000 --entrypoint kinlink-runner ghcr.io/teamscolah/kinlink:0.0.1 --host 0.0.0.0
+```
+
+It has no login, so keep it on `127.0.0.1` or a private network. Both are described in [docs/cli-contract.md](docs/cli-contract.md), with sample files in [contract/samples](contract/samples).
 
 ## The project file
 
@@ -80,6 +114,9 @@ fields:
 decide:
   auto_match: 0.99            # at or above: matched without review
   review: 0.80                # between review and auto_match: sent to the review page
+
+memory_limit: 1GB             # optional: compare in parts that fit; the same pairs as one run
+threads: 4                    # optional: worker threads (default: all cores)
 ```
 
 Values like `${REGISTRY_PASSWORD}` are read from environment variables, so secrets never go in the file.
@@ -117,13 +154,15 @@ Use a read-only database user. Kinlink never writes to the source.
 ## How it works
 
 1. **Standardise** each field by type: name tokens and phonetic keys, parsed dates, international phone numbers.
-2. **Block:** generate candidate pairs from the field types (same phone, same ID, or a shared name sound plus the same birth year or village) instead of comparing everyone with everyone.
+2. **Block:** generate candidate pairs from the field types (same phone, same ID, or a shared name sound plus the same birth year or village) instead of comparing everyone with everyone. A category where one value covers more than a fifth of the records, such as sex, is never used to make pairs, because its blocks would be too big. A rule that would make more than 100 candidate pairs per record is narrowed (a shared name sound + birth year becomes + village, + the full birth date, or all name sounds alike + birth year), and its narrowing is listed in the run's problems.
 3. **Score** each candidate pair with a Fellegi–Sunter model. Weights are learned by expectation maximisation, preferring training pairs that share an ID, then a name, because pairs that only share a phone are often relatives.
 4. **Cluster** pairs above the review threshold into groups, and store pairs, explanations and decisions in an embedded DuckDB file.
 
 ## Limits
 
-- **No login yet.** `kinlink serve` binds to `127.0.0.1`. Do not expose it on a network until authentication lands.
+- **No login.** `kinlink serve` binds to `127.0.0.1`. In Docker it needs `--host 0.0.0.0`; publish the port only to `127.0.0.1` or a trusted network.
+- **Set a memory limit for large populations.** With `memory_limit` in the project file (or `--memory-limit`), Kinlink learns from a sample of up to 200,000 records and compares the rest in parts that fit, giving the same pairs as one run. 138,000 records ran in 14 seconds using 0.8 GB with a 600 MB limit (1.2 GB without one); 1,000,000 records ran in a 1.5 GB container in about three minutes.
+- **Accuracy falls slowly with size.** On the synthetic benchmark, auto-match recall is 82% at 14,000 records, 78% at 138,000 and 74% at 1,000,000, at 95% precision throughout. In a bigger population more different people share a village, a birth year and a similar name, so pairs without a matching phone, ID or full birth date score lower. More evidence (household fields, a district) helps more than looser rules.
 - **Full runs only.** Every run rereads the source.
 - **People, not households.** Linking two whole households is not built yet.
 - **No cross-agency mode yet.** Linking two agencies' data without sharing personal data, using Bloom-filter encodings, is designed but not built.
@@ -134,7 +173,7 @@ Use a read-only database user. Kinlink never writes to the source.
 
 ```bash
 python -m venv .venv && .venv/bin/pip install -e ".[dev]"
-.venv/bin/ruff check src tests && .venv/bin/ruff format --check src tests
+.venv/bin/ruff check src tests contract benchmarks && .venv/bin/ruff format --check src tests contract benchmarks
 .venv/bin/pytest -m "not containers"     # fast suite
 .venv/bin/pytest                         # also MySQL and MongoDB tests (needs Docker)
 ```

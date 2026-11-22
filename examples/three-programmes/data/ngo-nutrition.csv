@@ -1,0 +1,443 @@
+record_id,first_name,other_names,surname,sex,date_of_birth,age,phone,ghana_card,region,district,village,true_person_id
+NG-000130,Emmanuel,Kwaku,Acheampong,M,03-Dec-14,,2.33595E+11,,Central,Cape Coast,Abura,289
+NG-000195,Daniel,,Ashong,M,27-Dec-23,,233500029039,,Greater Accra,Kpone-Katamanso,Appolonia,420
+NG-000002,Amah,,Opoku,F,28-Apr-01,,233249682180,,Greater Accra,Kpone-Katamanso,KAKASUNANKA,2
+NG-000344,Naa Adjeley,,Aryee,F,27-Mar-25,,233240446770,,Greater Accra,Kpone-Katamanso,Kakasunanka,766
+NG-000378,Quaye,,naa ayeley,F,29-Mar-15,,233245252120,,Greater Accra,Kpone-Katamanso,Kakasunanka,849
+NG-000235,Yaa,,yeboah,F,15-Nov-84,,233270386101,,Ashanti,Ejisu,Onwe,508
+NG-000079,yawa,,kpodo,F,12-Dec-19,,233595091807,,Volta,Ho,Akrofu,155
+NG-000316,Adwoa,comfort,yeboah,F,05-Feb-73,,,,Ashanti,Ejisu, Onwe ,688
+NG-000010,adwowa,,opoku,F,18-Jul-22,,233559997043,,Greater Accra,Kpone-Katamanso,Kakasunanka,25
+NG-000111,yaw,,Bonsu,M,28-Nov-19,,233245728095,,Ashanti,Ejisu,Kwamo,245
+NG-000232,richard,Kwami,Tsikata,M,23-Feb-85,,233557281880,,Greater Accra,Kpone-Katamanso,Appolonia,502
+NG-000364,nii laante,,Ashong,M,24-Dec-20,,233247188061,,Greater Accra,Kpone-Katamanso,Kpone,805
+NG-000193,Abena,,agyeman,F,01-Jan-20,,233543588346,,Ashanti,Ejisu,Ejisu,416
+NG-000418,vida,yaa,ansah,F,07-Feb-13,,,,Ashanti,Ejisu,Kwamo,942
+NG-000006,Kpodo,,afi,F,16-May-86,,233270989091,,Volta,Ho,akrofu,10
+NG-000321,Amina,,mahama,F,01-Jan-94,,233279131543,,Northern,Tolon,wantugu,700
+NG-000034,Kwame,,owusu,M,18-Jul-81,,233274655951,,Ashanti,Ejisu,Kwamo,70
+NG-000352,Comfort,Afua,Boatung,F,16-Oct-98,,233262688814,,Central,Cape Coast,Amamoma,782
+NG-000023,kwasi,prince,kusi,M,18-Nov-18,,233548438453,,Ashanti,Ejisu,Kwamo,56
+NG-000093,Afua,,Owusu,F,25-Jul-25,,233503372037,,Central,Cape Coast, Ekon ,191
+NG-000097,afua,,asante,F,22-Mar-03,,233570953833,,Ashanti,Ejisu,Kwamo,198
+NG-000312,Mohammed,Joseph,Fuseini,M,16-Mar-10,,233543426746,,Northern,Tolon,Tolon,680
+NG-000046,Amina,,yakubu,F,06-May-13,,,,Northern,Tolon,KPENDUA,97
+NG-000346,kwame,Daniel,ofoir,M,08-Feb-58,,233268274855,,Ashanti,Ejisu,Onwe,771
+NG-000172,Adwoa,,nkrumah,F,01-Oct-51,,233572863491,,Volta,Ho,Hodzo,380
+NG-000393,mohammed,abubakar,abubakar,M,19-Feb-12,,233268764304,,Northern,Tolon,Nyankpala,879
+NG-000012,Emmanuel,yaw,kusi,M,15-Jan-26,,233559997043,,Greater Accra,Kpone-Katamanso,Kakasunanka,29
+NG-000401,kingsley,kwami,agbeko,M,16-Mar-63,,233243166070,,Greater Accra,Kpone-Katamanso,Zenu,899
+NG-000092,Comfort,Yaa,bonsu,F,04-Aug-88,,233503372037,GHA-912352443-2,Central,Cape Coast, Ekon ,190
+NG-000238,Yaa,,badu,F,13-Apr-00,,233544330918,,Central,Cape Coast,Amamoma,515
+NG-000420,Komla,,ametefe,M,,8,233590945461,,Volta,Ho,sokode,947
+NG-000302,vida,,lamptey,F,23-Feb-68,,233505058604,,Greater Accra,Kpone-Katamanso,KPONE,659
+NG-000197,Joe,,Antwi,M,10-Oct-18,,233574587801,,Central,Cape Coast,Abura,426
+NG-000296,Joyce,Yaa,asante,F,01-Nov-90,,233592580863,GHA-895419881-2,Central,Cape Coast,,637
+NG-000113,nii ayi,,Lamptey,M,24-Jun-09,,2.33543E+11,,Greater Accra,Kpone-Katamanso,Kakasunanka,252
+NG-000264,akosua,,ofori,F,24-Aug-24,,,,Ashanti,Ejisu,Kwamo,575
+NG-000306,Naa Okailey,,Aryee,F,,10,233264530655,,Greater Accra,Kpone-Katamanso,,666
+NG-000129,Akua,,Acheampong,F,07-Jul-21,,233595222025,,Central,Cape Coast,Abura,288
+NG-000202,kingsley,kwasi,appiah,M,17-Jun-56,,2.33503E+11,,Ashanti,Ejisu,Besease,442
+NG-000171,ansah,kwame,Richard,M,25-Apr-09,,233276102251,,Volta,Ho,Sokode,379
+NG-000336,Naa Kai,,ashong,F,20-Nov-26,,233265458390,,Greater Accra,Kpone-Katamanso,Kakasunanka,746
+NG-000166,hawa,,Mahema,F,08-Jun-13,,233208204947,,Northern,Tolon,Kpendua,372
+NG-000065,asante,,Kwadwo,M,27-Apr-70,,233276701170,,Greater Accra,Kpone-Katamanso,Zenu,136
+NG-000404,Akosua,Grace,Acheampong,F,13-Dec-81,,233558826793,,Central,Cape Coast,Kakumdo,904
+NG-000035,Samuel,Kwasi,Owusu,M,01-Mar-20,,233274655951,,Ashanti,Ejisu,Kwamo,73
+NG-000230,Yawa,,gbedemah,F,08-Oct-70,,233570332691,,Volta,Ho,hodzo,499
+NG-000251,Naa Adjeley,,aryee,F,09-Nov-92,,2.33241E+11,,Greater Accra,Kpone-Katamanso,Zenu,536
+NG-000047,Danny,nii armah,kotey,M,21-Feb-65,,233261447780,,Greater Accra,Kpone-Katamanso,Zenu,100
+NG-000184,Kodzo,,Kumah,M,,15,233591877067,,Volta,Ho,HODZO,399
+NG-000414,kofi,,Darko,M,29-Dec-50,,233262868735,GHA-248591426-5,Ashanti,Ejisu,,934
+NG-000061,seidu,alhassan,Salifu,M,10-May-10,,233268778588,,Northern,Tolon,Tolon,128
+NG-000124,adwoa,,darko,F,13-Mar-95,,233276649534,,Central,Cape Coast,Amamoma,276
+NG-000028,patience,abena,gyamfi,F,25-Sep-12,,233595229033,,Volta,Ho,Sokode,62
+NG-000064,esther,yawa,Gbedemah,F,31-Oct-19,,233598957257,,Greater Accra,Kpone-Katamanso,Kpone,134
+NG-000374,afua,,mensah,F,08-Mar-24,,,,Central,Cape Coast,,839
+NG-000081,Gift,,ametefe,F,01-Jan-19,,233549202319,,Volta,Ho,Klefe,161
+NG-000304,Ayishetu,,issah,F,02-Jun-17,,233595472476,,Ashanti,Ejisu,kwamo,663
+NG-000267,Vdia,Akosua,Darko,F,23-Aug-15,,233543645193,,Ashanti,Ejisu,Onwe,582
+NG-000399,esther,Abena,Osei,F,12-Sep-17,,233553182364,,Ashanti,Ejisu,Besease,891
+NG-000170,Ebenezer,yaw,ansah,M,26-Jan-23,,233276102251,,Volta,Ho,Sokode,378
+NG-000138,Abena,Mercy,frimpong,F,06-Nov-12,,233558432725,,Ashanti,Ejisu,Ejisu,312
+NG-000412,Kwadwo,,Ofori,M,14-Mar-60,,233506402295,GHA-662557026-7,Central,Cape Coast,Abura,926
+NG-000147,ama,Patience,Dzokoto,F,01-Jan-13,,233508099896,,Volta,Ho,,339
+NG-000215,linda,Ama,kusi,F,,,2.33592E+11,,Central,Cape Coast,Amamoma,471
+NG-000367,mariama,,sulemana,F,06-Jan-17,,233591154797,GHA-516881808-3,Northern,Tolon,Tolon,814
+NG-000050,nii ayi,,Kotey,M,12-Apr-11,,233261447780,,Greater Accra,Kpone-Katamanso,Zenu,105
+NG-000381,yakubu,,Abdul,M,08-Mar-19,,233501467059,,Northern,Tolon,tolon,854
+NG-000087,Aba,,Ossei,F,01-Jan-76,,233260574465,GHA-109568052-1,Central,Cape Coast, Kakumdo ,173
+NG-000016,yaa,,Darko,F,08-Mar-12,,233574355235,,Central,Cape Coast,,37
+NG-000135,jyoce,afi,Fiadzigbey,F,25-Aug-67,,2.33503E+11,,Volta,Ho,Akrofu,303
+NG-000359,joyce,Naa Ayeley,Quarshie,F,27-Nov-68,,233245076259,,Greater Accra,Kpone-Katamanso,Kpone,794
+NG-000382,Kingsley,Yawo,agbenyega,M,26-Feb-26,,233500061641,,Volta,Ho,Klefe,857
+NG-000026,Comfort,abena,Gyamfi,F,15-Jul-75,,233276611574,,Volta,Ho,Sokode,59
+NG-000221,rammatu,,Sulemana,F,,,233243674344,,Northern,Tolon,Tolon,484
+NG-000442,Amina,vida,sulemana,F,16-Dec-10,,233276639030,,Northern,Tolon,Tolon,1000
+NG-000188,Linda,adwoa,Mensah,F,22-Oct-12,,233543590806,GHA-505365908-2,Ashanti,Ejisu,KWAMO,407
+NG-000205,Issah,,mahama,M,16-Apr-53,,233599102354,,Northern,Tolon,tolon,449
+NG-000056,daniel,kwabena,adjei,M,16-Nov-21,,233206303867,,Central,Cape Coast,Amamoma,118
+NG-000220,amna,,salifu,F,02-Apr-19,,233548120594,,Northern,Tolon,Tolon,482
+NG-000353,Memuna,,Alhassan,F,10-Jun-65,,233271985347,GHA-743401057-2,Northern,Tolon,Tolon,784
+NG-000313,Yawo,,fiadzigbey,M,13-Apr-77,,2.33262E+11,,Volta,Ho,Klefe,681
+NG-000427,samuel,Kwadwo,bonsu,M,13-Apr-98,,233570875669,,Greater Accra,Kpone-Katamanso,kpone,967
+NG-000131,Abla,,kumah,F,24-Oct-95,,233507849596,GHA-831547359-6,Volta,Ho,Hodzo,293
+NG-000022,acheampong,joyce,akua,F,01-Jan-22,,233556535001,,Ashanti,Ejisu,Ejisu,52
+NG-000376,kosei,,ahiable,M,18-Aug-74,,233598103721,,Volta,Ho,Hodzo,843
+NG-000146,Pat,Abla,dokoto,F,21-Jun-22,,233508099896,,Volta,Ho,Sokode,338
+NG-000248,yakubu,,Alhassan,M,13-Aug-09,,233506370392,,Northern,Tolon,Nyankpala,529
+NG-000007,liz,afi,kpodo,F,12-Jul-91,,,GHA-247767551-2,Volta,Ho,Akrofu,11
+NG-000278,linda,,tetteh,F,02-Sep-68,,2.33542E+11,,Greater Accra,Kpone-Katamanso, Zenu ,603
+NG-000429,Prince,Kwaku,adzah,M,16-Sep-09,,233263682552,,Greater Accra,Kpone-Katamanso,,972
+NG-000112,gifty,naa dedei,Lamptey,F,01-Jan-90,,233591921361,GHA-769542275-6,Greater Accra,Kpone-Katamanso,,248
+NG-000407,Richard,Yawo,Dzokoto,M,19-Dec-24,,2.33208E+11,,Volta,Ho,Klefe,916
+NG-000366,alhassan,,suleamna,M,20-Sep-13,,2.33591E+11,,Northern,Tolon,Tolon,813
+NG-000110,Akosua,Vida,Bonsu,F,23-Jun-24,,233558852318,,Ashanti,Ejisu,Kwamo,244
+NG-000209,Kossi,,Ahiable,M,04-Feb-90,,233264951693,,Greater Accra,Kpone-Katamanso,Kakasunanka,460
+NG-000396,Amina,,Haruna,F,09-Apr-09,,233577679467,GHA-906117028-1,Northern,Tolon,Nyankpala,886
+NG-000293,richard,,opoku,M,01-Dec-10,,233247221803,,Central,Cape Coast,Amamoma,633
+NG-000109,kwabena,,kusi,M,08-May-73,,,,Ashanti,Ejisu, Onwe ,239
+NG-000098,afua,,asante,F,,7,233203382652,,Ashanti,Ejisu,Kwamo,200
+NG-000371,memunna,,Salifu,F,04-Dec-89,,233592616018,,Northern,Tolon,Wantugu,829
+NG-000432,fuseini,,mahama,M,01-Jan-81,,233200795757,,Northern,Tolon,Nyankpala,976
+NG-000080,ayishetu,,yakubu,F,24-May-64,,233278135594,,Northern,Tolon,Nyankpala,156
+NG-000211,asante,Patience,yaa,F,02-Sep-93,,233202201647,,Ashanti,Ejisu,Besease,465
+NG-000031,grace,,fiadzigbey,F,25-Mar-01,,2.33573E+11,GHA-445459676-5,Greater Accra,Kpone-Katamanso,Zenu,65
+NG-000419,akossiwa,,Ametefe,F,03-Aug-25,,233546395377,,Volta,Ho,Sokode,945
+NG-000360,naa adjeley,,Aryee,F,08-Jun-69,,233245076259,,Greater Accra,Kpone-Katamanso,Kpone,795
+NG-000161,yewa,,agbeko,F,07-Oct-21,,233592930980,,Central,Cape Coast,Kakumdo,364
+NG-000013,Kwabena,Emmanuel,asante,M,23-Feb-72,,,,Ashanti,Ejisu,KWAMO,30
+NG-000089,Gifty,,agyeman,F,01-Jan-59,,233240191276,GHA-948470431-9,Ashanti,Ejisu, Kwamo ,175
+NG-000104,afua,,appiah,F,16-Oct-53,,233505679902,GHA-149686801-6,Central,Cape Coast,Abura,215
+NG-000402,Prince,Kodzo,Agbenyega,M,20-Jun-66,,233243166070,GHA-612074884-4,Greater Accra,Kpone-Katamanso,Zenu,900
+NG-000387,samuel,Kwaku,amoah,M,16-Sep-15,,233551887751,,Ashanti,Ejisu,Kwamo,868
+NG-000440,abla,,Ametefe,F,01-Jan-59,,2.33551E+11,,Volta,Ho, Hodzo ,995
+NG-000337,kwami,,Kpodo,M,28-Aug-10,,233200224356,,Volta,Ho,Sokode,749
+NG-000011,Grace,Akosua,Kuis,F,20-Sep-09,,233559997043,,Greater Accra,Kpone-Katamanso,Kakasunanka,26
+NG-000045,Aozo,,Gbdemah,F,25-Feb-85,,233572592955,,Greater Accra,Kpone-Katamanso, Kakasunanka ,94
+NG-000428,veda,Ama,boateng,F,20-Aug-16,,233277652481,,Greater Accra,Kpone-Katamanso,Kpone,968
+NG-000020,Salamatu,,Abubakar,F,14-Aug-20,,2.33209E+11,,Northern,Tolon,,44
+NG-000384,Patience,yaa,Yeboah,F,22-Dec-77,,2.33554E+11,,Greater Accra,Kpone-Katamanso, Appolonia ,861
+NG-000271,amina,,salifu,F,29-Apr-01,,,,Northern,Tolon,Kpendua,590
+NG-000025,Abenah,Patience,gyamfi,F,20-Aug-74,,233595229033,GHA-386067715-2,Volta,Ho,Sokode,58
+NG-000242,kwame,,kusi,M,05-Jan-74,,233202692704,,Greater Accra,Kpone-Katamanso,Zenu,522
+NG-000354,linda,Ama,boateng,F,25-Nov-50,,,,Ashanti,Ejisu,Ejisu,787
+NG-000186,Abena,,antwi,F,12-Jun-90,,2.33549E+11,,Central,Cape Coast,Kakumdo,401
+NG-000141,abdul,,Salifu,M,17-Jan-10,,233266425264,,Northern,Tolon,Kpendua,323
+NG-000015,Akosua,,darko,F,16-Nov-14,,233574355235,GHA-355943145-8,Central,Cape Coast,Amamoma,36
+NG-000229,Ramatu,fatima,iddrisu,F,25-Dec-20,,233277936763,,Northern,Tolon,Nyankpala,498
+NG-000265,Linda,Ama,Darko,F,27-Nov-54,,233543645193,,Ashanti,Ejisu,Onwe,580
+NG-000256,patience,afua,osei,F,12-Dec-08,,233570375493,,Ashanti,Ejisu,Onwe,551
+NG-000426,Amina,,haruna,F,04-Jul-72,,233279801125,,Northern,Tolon,Tolon,961
+NG-000307,francis,yaw,srapong,M,26-Jul-73,,233594142269,GHA-752246714-8,Central,Cape Coast,Abura,669
+NG-000003,akos,Gifty,opoku,F,22-May-22,,233249682180,,Greater Accra,Kpone-Katamanso,Kakasunanka,5
+NG-000345,Elizabeth,naa okailey,tetteh,F,19-Jun-58,,233247887692,GHA-393717511-4,Greater Accra,Kpone-Katamanso,Zenu,769
+NG-000390,Salamatu,,abubakar,F,08-Jun-53,,233268764304,,Northern,Tolon,Nyankpala,875
+NG-000094,akua,,Owusu,F,28-Oct-15,,2.33503E+11,,Central,Cape Coast,Ekon,193
+NG-000410,fatima,,Yakubu,F,25-Nov-11,,233558214141,,Northern,Tolon,Kpendua,922
+NG-000214,Ebenezer,Kwasi,Agyemna,M,18-Oct-81,,233267143479,,Central,Cape Coast,Amamoma,470
+NG-000369,akossiwa,,ametefe,F,09-Apr-61,,233546259915,GHA-550725719-4,Volta,Ho, Klefe ,823
+NG-000441,fuseini,,Sulemana,M,18-May-60,,2.33509E+11,,Northern,Tolon,Tolon,998
+NG-000274,Bonsu,Linda,Ama,F,13-Mar-76,,2.33545E+11,GHA-317082752-4,Ashanti,Ejisu,Besease,594
+NG-000350,kwadwo,Ebenezer,badu,M,09-May-23,,233244197208,,Ashanti,Ejisu,ONWE,778
+NG-000314,Kossi,,kpodo,M,24-Nov-85,,233550581114,,Volta,Ho,Klefe,682
+NG-000051,kossi,,Gbedemah,M,14-Nov-76,,233266129259,,Volta,Ho,Sokode,106
+NG-000019,nii lante,,Tetteh,M,03-Nov-14,,233554537332,,Greater Accra,Kpone-Katamanso,Kpone,41
+NG-000096,adjei,,Kweku,M,18-Apr-01,,233540546400,,Ashanti,Ejisu,Kwamo,197
+NG-000330,kofi,,acheampong,M,12-Oct-18,,233266190528,GHA-856842635-7,Greater Accra,Kpone-Katamanso,Kakasunanka,731
+NG-000116,Grace,Akua,nkrumah,F,,4,233545855064,,Ashanti,Ejisu,,256
+NG-000331,Komla,,Fiadzigbey,M,08-Dec-53,,233264420312,GHA-631324524-1,Greater Accra,Kpone-Katamanso,Kpone,733
+NG-000394,darko,,dan,M,12-Aug-00,,,,Ashanti,Ejisu,Ejisu,880
+NG-000290,alhasan,,abubakar,M,27-Apr-18,,233500795378,,Northern,Tolon,Kpendua,623
+NG-000383,Hawa,,sulemana,F,25-Apr-76,,2.33208E+11,,Northern,Tolon,Tolon,859
+NG-000433,Francis,yaw,frimpong,M,24-Mar-22,,233240392670,,Central,Cape Coast,KAKUMDO,980
+NG-000086,Joe,komla,Tsikata,M,,10,233570700394,,Volta,Ho,Hodzo,170
+NG-000254,Joyce,,Durko,F,17-Oct-87,,233545402932,,Central,Cape Coast,Abura,546
+NG-000030,Ama,Mercy,tsikata,F,20-Jan-51,,2.33245E+11,GHA-400880736-6,Greater Accra,Kpone-Katamanso,Appolonia,64
+NG-000217,Mercy,Afua,Agyeman,F,05-Dec-08,,233267143479,,Central,Cape Coast,Amamoma,473
+NG-000237,Comfort,Afua,Opoku,F,09-Jul-04,,233577168592,,Central,Cape Coast,Amamoma,514
+NG-000372,richard,Kwaku,Mensah,M,03-Jun-20,,233241889654,,Central,Cape Coast,Amamoma,836
+NG-000334,afua,Elizabeth,darko,F,26-Nov-10,,233594157262,,Central,Cape Coast,Ekon,740
+NG-000069,Joyce,naa ayeley,lamptey,F,21-Dec-16,,233261445741,,Greater Accra,Kpone-Katamanso,Appolonia,142
+NG-000318,ekua,,sarpong,F,,,233575747511,,Central,Cape Coast,abura,692
+NG-000155,abbubakar,,Abdul,M,12-Aug-25,,233509206173,,Northern,Tolon,nyankpala,350
+NG-000180,grace,adzo,amegashie,M,12-Mar-18,,233264615032,,Greater Accra,Kpone-Katamanso,Zenu,392
+NG-000411,Ibrahim,,yakubu,M,12-Dec-09,,2.33558E+11,,Northern,Tolon,Kpendua,924
+NG-000158,akosua,,Owusu,F,03-May-15,,233248612831,,Ashanti,Ejisu, Kwamo ,357
+NG-000289,ibrahim,mohammed,Abubakar,M,27-Aug-16,,233500795378,GHA-516202056-6,Northern,Tolon,Kpendua,622
+NG-000322,mariama,,Abubakar,F,14-Jun-55,,233204156519,,Northern,Tolon,Kpendua,702
+NG-000210,ama,,Frimpong,F,12-May-90,,,GHA-315102233-0,Ashanti,Ejisu,Besease,464
+NG-000225,Afi,vida,gbedemah,F,07-Aug-09,,233262384167,,Greater Accra,Kpone-Katamanso,Kpone,492
+NG-000351,Ebenezer,,frimpong,M,06-Sep-22,,233244197208,,Ashanti,Ejisu,Onwe,781
+NG-000123,ebenezer,kofi,Darko,M,10-Aug-90,,233208208709,GHA-491940125-3,Central,Cape Coast,Amamoma,275
+NG-000438,Abena,,Yeboah,F,01-May-12,,233241784585,,Greater Accra,Kpone-Katamanso,Zenu,992
+NG-000268,kingsley,kwame,asante,M,,,233204629914,GHA-851608259-2,Ashanti,Ejisu,Besease,583
+NG-000317,mercy,Adwoa,Darko,F,26-Jan-76,,2.33572E+11,,Central,Cape Coast, Abura ,691
+NG-000049,Patience,Naa Kai,Kotey,F,31-Jan-14,,233261447780,,Greater Accra,Kpone-Katamanso,Zenu,103
+NG-000060,Memuna,,Salifu,F,05-Dec-19,,2.33269E+11,,Northern,Tolon,Tolon,126
+NG-000009,kwaku,,Kusi,M,10-Jan-62,,233559997043,,Greater Accra,Kpone-Katamanso,Kakasunanka,24
+NG-000156,fuseini,,abubakar,M,13-Aug-16,,233248593423,,Northern,Tolon,Nyankpala,351
+NG-000358,kwadwo,,Ansah,M,,,233205652529,,Central,Cape Coast,Ekon,792
+NG-000018,nii ayi,,Tetteh,M,04-Jun-18,,233554537332,,Greater Accra,Kpone-Katamanso,Kpone,40
+NG-000085,tsikata,kodzo,samuel,M,11-Feb-63,,233576812038,,Volta,Ho,Hodzo,166
+NG-000048,naaokailey,,Kotey,F,,6,233244421586,,Greater Accra,Kpone-Katamanso,,101
+NG-000118,Ayishetu,,Abubakar,F,19-Feb-79,,2.33272E+11,,Northern,Tolon,Nyankpala,264
+NG-000315,comfort,Abena,Agyeman,F,08-Oct-91,,233245772780,,Ashanti,Ejisu,Kwamo,684
+NG-000392,abdul,,Abubakar,M,10-Aug-13,,2.33269E+11,,Northern,Tolon, Nyankpala ,878
+NG-000041,Afi,,Agbenyega,F,07-Jun-57,,2.33576E+11,GHA-774782108-9,Volta,Ho,Sokode,83
+NG-000284,emmanuel,kwami,fiadzigbey,M,,35,2.33544E+11,,Volta,Ho,Hodzo,617
+NG-000228,Rahinatu,,Iddrisu,F,28-Jan-10,,233277936763,,Northern,Tolon,Nyankpala,497
+NG-000234,Afi,,tsikata,F,02-Sep-22,,2.33273E+11,,Greater Accra,Kpone-Katamanso,Appolonia,506
+NG-000309,Adwoa,,ansah,F,21-Mar-11,,,,Ashanti,Ejisu,kwamo,674
+NG-000121,mohamed,,issah,M,,,233552320292,,Northern,Tolon,TOLON,271
+NG-000253,agbenyega,,Yawa,F,21-Sep-17,,233243736705,,Volta,Ho,SOKODE,544
+NG-000435,rahina,,haruna,F,07-May-15,,2.33208E+11,,Ashanti,Ejisu,Besease,988
+NG-000057,tsikata,,Abla,F,18-Aug-09,,,,Greater Accra,Kpone-Katamanso,Kakasunanka,120
+NG-000058,Afi,,tsikata,F,24-Feb-12,,233545914947,,Greater Accra,Kpone-Katamanso,Kakasunanka,122
+NG-000052,osei,patience,adwoa,F,13-Jan-20,,,,Greater Accra,Kpone-Katamanso,Zenu,109
+NG-000090,kwadwo,,Agyeman,M,11-Sep-17,,233246138341,,Ashanti,Ejisu,Kwamo,178
+NG-000379,nii armah,francis,lartey,M,31-Aug-09,,233245252120,,Greater Accra,Kpone-Katamanso,Kakasunanka,850
+NG-000070,Seidu,,iddrisu,M,28-Jul-86,,233503175480,,Northern,Tolon,Nyankpala,143
+NG-000361,nii odoi,,quarshie,M,10-May-09,,233245076259,,Greater Accra,Kpone-Katamanso,Kpone,796
+NG-000341,fiadzigbey,,komla,M,15-Sep-20,,233578197722,,Volta,Ho,klefe,761
+NG-000294,ebenezer,Kofi,Kpodo,M,22-Feb-80,,233208272128,,Central,Cape Coast,Ekon,634
+NG-000261,Samuel,Kwadwo,Danso,M,05-Nov-56,,233247257634,,Central,Cape Coast,Amamoma,564
+NG-000239,opoku,,Afua,F,04-Feb-22,,,,Central,Cape Coast,Amamoma,516
+NG-000174,akossiwa,,gbedemah,F,08-Jan-11,,233265362434,,Volta,Ho,Sokode,384
+NG-000162,gifty,adzo,Agbeko,F,14-Sep-26,,233592930980,,Central,Cape Coast,Kakumdo,365
+NG-000033,isaac,kwaku,fiadzigbey,M,04-Jun-22,,,,Greater Accra,Kpone-Katamanso,Zenu,68
+NG-000255,Comfort,Afua,Osei,F,20-Jul-62,,,,Ashanti,Ejisu,Onwe,549
+NG-000288,Rahinatu,Memuna,Haruna,F,01-Jan-88,,233507476337,,Northern,Tolon,,621
+NG-000348,Kofi,,Gyamfi,M,29-Sep-00,,233543529669,,Ashanti,Ejisu,Kwamo,774
+NG-000291,salamatu,,Mahama,F,02-Nov-15,,2.33541E+11,,Ashanti,Ejisu,Onwe,628
+NG-000177,seidu,,Yakubu,M,13-Mar-13,,2.33204E+11,,Northern,Tolon, Wantugu ,387
+NG-000377,Afi,,fidazigbey,F,01-Jan-72,,233203155938,,Volta,Ho,Hodzo,844
+NG-000149,kwame,,badu,M,27-Jan-01,,233273420206,,Central,Cape Coast,Amamoma,342
+NG-000356,Akosua,,ofoori,F,25-Aug-13,,2.33279E+11,,Ashanti,Ejisu,Ejisu,789
+NG-000276,Kwasi,,yeboah,M,14-Oct-62,,233266108592,GHA-508273699-1,Ashanti,Ejisu,Ejisu,599
+NG-000231,gbedemah,afi,Esther,F,21-Oct-16,,,,Volta,Ho,Hodzo,500
+NG-000169,Gifty,akosua,ansah,F,13-Apr-03,,233590448999,,Volta,Ho,Sokode,376
+NG-000108,Ama,Grace,Bonsu,F,23-May-26,,233504071039,GHA-246178667-1,Ashanti,Ejisu,Ejisu,229
+NG-000422,Abena,,bonsu,F,16-Sep-80,,,,Central,Cape Coast,Abura,950
+NG-000365,ama,Linda,baddu,F,04-Jul-26,,,,Greater Accra,Kpone-Katamanso,Kakasunanka,809
+NG-000320,Samuel,Kwadwo,Nkrumah,M,15-Aug-88,,,,Central,Cape Coast,Kakumdo,699
+NG-000223,prince,kwasi,Owusu,M,19-Mar-72,,233598470979,,Central,Cape Coast,Kakumdo,487
+NG-000168,Afi,,fiadzigbey,F,21-Dec-07,,233261273437,,Volta,Ho,Akrofu,374
+NG-000380,Ramatu,,yakubu,F,,,233501467059,,Northern,Tolon,Tolon,852
+NG-000424,Joyce,akua,Bonsu,F,,,233241360237,,Central,Cape Coast,Abura,955
+NG-000213,Maryam,,alhassan,F,05-Mar-09,,233541175307,GHA-790266433-0,Northern,Tolon,,468
+NG-000343,Naa Ayeley,,Aryee,F,15-Jan-67,,233267373982,,Greater Accra,Kpone-Katamanso,Kakasunanka,765
+NG-000423,kwadwo,Francis,bonsu,M,27-May-13,,2.33268E+11,GHA-773908972-4,Central,Cape Coast,Abura,953
+NG-000120,hawa,amina,issah,F,29-Aug-79,,233552320292,,Northern,Tolon,Tolon,269
+NG-000247,Ibrahim,,alhassan,M,27-Nov-13,,233506370392,,Northern,Tolon,Nyankpala,528
+NG-000039,ama,,Acheampong,F,01-Nov-97,,233556969002,GHA-064569742-2,Greater Accra,Kpone-Katamanso,Appolonia,79
+NG-000389,zakari,,iddrisu,M,15-Jul-16,,2.33596E+11,,Northern,Tolon,Kpendua,873
+NG-000136,ebenezer,,Nkrumah,M,24-Mar-20,,233597408097,,Ashanti,Ejisu,,308
+NG-000362,Hawa,Mercy,alhasssan,F,01-Jan-24,,233572760141,,Northern,Tolon,Tolon,799
+NG-000173,Isaac,Kwaku,nkrumah,M,27-May-59,,233207964714,GHA-344562699-7,Volta,Ho,Hodzo,381
+NG-000038,gifty,akosua,Acheampong,F,09-Aug-92,,233244134542,,Greater Accra,Kpone-Katamanso,,78
+NG-000277,Ama,,yeboah,F,27-Jan-24,,2.33541E+11,,Ashanti,Ejisu,Ejisu,602
+NG-000386,Meercy,yaa,amoah,F,09-Dec-21,,233551887751,,Ashanti,Ejisu,Kwamo,867
+NG-000413,Kotey,esther,naa kai,F,29-Sep-19,,233544882472,,Greater Accra,Kpone-Katamanso,Appolonia,932
+NG-000148,fatima,,Saliifu,F,13-Feb-00,,233245272518,GHA-762953845-3,Northern,Tolon,Nyankpala,341
+NG-000250,Ama,,Badu,F,28-Feb-81,,233542684950,GHA-608928421-9,Central,Cape Coast,Amamoma,534
+NG-000326,Amina,,iddrisu,F,25-Jan-10,,233547461258,,Northern,Tolon,Nyankpala,721
+NG-000252,Akosua,,amoah,F,31-Jul-83,,233545563923,,Central,Cape Coast,Ekon,537
+NG-000178,ramatu,,Yakubu,F,06-Aug-23,,233204083170,,Northern,Tolon,Wantugu,388
+NG-000119,Alhassan,,Alhassan,M,01-Jul-99,,,,Northern,Tolon,TOLON,265
+NG-000272,slaamatu,,issah,F,01-Jan-23,,2.33262E+11,,Northern,Tolon,kpendua,591
+NG-000021,kinsley,kwame,Acheampong,M,22-Mar-58,,233556535001,GHA-562380097-8,Ashanti,Ejisu,Ejisu,49
+NG-000333,Mercy,yaa,Antwi,F,27-Mar-14,,233594157262,,Central,Cape Coast,Ekon,739
+NG-000226,abubakar,,iddrisu,M,29-Oct-74,,233277936763,GHA-456519160-5,Northern,Tolon,Nyankpala,493
+NG-000430,kwaku,,adzah,M,08-Jun-16,,2.33264E+11,,Greater Accra,Kpone-Katamanso,Appolonia,973
+NG-000415,Joseph,yaw,darko,M,02-Sep-10,,233262868735,,Ashanti,Ejisu,Kwamo,936
+NG-000106,Naa Dedei,,Quaye,F,06-Apr-72,,2.33269E+11,,Greater Accra,Kpone-Katamanso,Kpone,224
+NG-000201,Zakaria,,seidu,M,02-Nov-74,,,GHA-227924084-9,Northern,Tolon,nyankpala,441
+NG-000243,Mercy,Afua,Ansah,F,29-Aug-25,,,,Greater Accra,Kpone-Katamanso,Zenu,523
+NG-000332,comfort,Aku,Agbenyega,F,15-Feb-23,,233555436213,,Volta,Ho,Klefe,737
+NG-000416,Mercy,Adwoa,Ansah,F,10-Dec-73,,233202524562,,Ashanti,Ejisu,Kwamo,938
+NG-000299,Kwami,samuel,kpodo,M,09-May-26,,233506743905,,Volta,Ho,Klefe,644
+NG-000297,kinsley,Kwasi,Bonsu,M,08-Dec-24,,233592580863,,Central,Cape Coast,Ekon,638
+NG-000219,esther,abena,Gyamfi,F,14-Jun-16,,233275692724,,Central,Cape Coast,Abura,480
+NG-000421,akossiwa,Comfort,ametefe,F,28-Jan-24,,233546395377,,Volta,Ho,Sokode,949
+NG-000305,Grace,,Aryee,F,01-Jan-75,,233597218626,GHA-367441760-0,Greater Accra,Kpone-Katamanso,,665
+NG-000105,Issah,,yakubu,M,12-Jun-59,,233596486934,GHA-232079657-4,Northern,Tolon,Kpendua,222
+NG-000054,Samuel,Yaw,Osei,M,14-Jul-11,,,GHA-921580762-5,Greater Accra,Kpone-Katamanso,Zenu,111
+NG-000063,Kodzo,isaac,Gbedemah,M,26-Jun-23,,233598957257,,Greater Accra,Kpone-Katamanso,Kpone,133
+NG-000439,Seidu,,yakubu,M,22-Sep-75,,233501577243,,Northern,Tolon,Tolon,993
+NG-000036,Daniel,Kofi,agbeko,M,14-Jul-17,,,GHA-323756025-7,Volta,Ho, Sokode ,75
+NG-000143,Yakubu,Abdul,Sulemana,M,14-Aug-16,,233553214681,,Northern,Tolon,Nyankpala,333
+NG-000083,emmanual,Kodzo,ametefe,M,15-Jan-24,,233549202319,,Volta,Ho,Klefe,163
+NG-000199,memuna,,Salifu,F,27-May-94,,233546331934,,Northern,Tolon,Wantugu,430
+NG-000027,gifty,Adwoa,Gyamfi,F,01-Jan-24,,2.33595E+11,,Volta,Ho,Sokode,60
+NG-000165,Abubakar,,Mahama,M,07-Aug-13,,233208204947,,Northern,Tolon,,371
+NG-000298,yaa,linda,Asante,F,19-Jul-18,,,,Central,Cape Coast,Ekon,639
+NG-000286,Adzo,,Fiadzigbey,F,01-Sep-25,,233544130129,,Volta,Ho,,619
+NG-000102,kwasi,,nkrumah,M,05-Apr-98,,233546805686,,Central,Cape Coast,Amamoma,211
+NG-000388,Fuseuni,Richard,Iddrisu,M,01-Apr-25,,233596484065,GHA-046701800-6,Northern,Tolon,Kpendua,872
+NG-000273,Yakubu,,Issah,M,23-Dec-11,,233261913954,,Northern,Tolon,Kpendua,592
+NG-000017,nii kwi,,tetteh,M,11-Mar-52,,233200965134,,Greater Accra,Kpone-Katamanso,Kpone,38
+NG-000409,Joseph,Kwaku,Boateng,M,,14,2.33208E+11,,Central,Cape Coast,KAKUMDO,919
+NG-000160,Esther,Adzo,agbeko,F,18-Dec-77,,233248048488,,Central,Cape Coast,Kakumdo,362
+NG-000150,Badu,,afua,F,06-Dec-24,,233273420206,,Central,Cape Coast,Amamoma,345
+NG-000099,Yaw,,asante,M,,,233203382652,,Ashanti,Ejisu,Kwamo,202
+NG-000406,Esther,,tetteh,F,14-Dec-08,,233271949313,,Greater Accra,Kpone-Katamanso,Zenu,911
+NG-000125,Akosua,gifty,Badu,F,16-Apr-67,,233571712839,GHA-936437145-3,Ashanti,Ejisu,,278
+NG-000189,Patience,,agbenyega,F,01-Jan-73,,2.33272E+11,,Volta,Ho,Klefe,408
+NG-000408,Ama,,boateng,F,19-Apr-08,,2.33208E+11,GHA-763774670-3,Central,Cape Coast,Kakumdo,918
+NG-000137,Elizabeth,abena,frimpong,F,06-Sep-98,,233558432725,,Ashanti,Ejisu,Ejisu,311
+NG-000181,Amegashie,komla,Richard,M,03-Nov-20,,233264615032,,Greater Accra,Kpone-Katamanso,Zenu,393
+NG-000074,Esther,abena,antwi,F,22-Aug-23,,233547615223,,Central,Cape Coast,Ekon,148
+NG-000140,Salamatu,Comfort,Salifu,F,23-Jan-26,,,,Northern,Tolon,,321
+NG-000067,dan,Kwasi,Asante,M,30-Jun-24,,233507867535,,Greater Accra,Kpone-Katamanso,Zenu,138
+NG-000145,afi,,ahiable,F,21-Dec-12,,,,Volta,Ho,Sokode,337
+NG-000004,yaw,,offori,M,23-Mar-00,,233274830794,,Greater Accra,Kpone-Katamanso,Appolonia,6
+NG-000212,Mariama,zenabu,Alhasan,F,11-Jan-81,,233270589294,GHA-073594206-5,Northern,Tolon,Kpendua,467
+NG-000127,akua,,Acheamppong,F,15-Feb-67,,2.33276E+11,GHA-267082478-7,Central,Cape Coast,ABURA,286
+NG-000163,Afi,,adzah,F,05-Feb-10,,233557303472,,Greater Accra,Kpone-Katamanso,Zenu,367
+NG-000042,Esthr,,Agbenyega,F,18-Apr-57,,233550146048,,Volta,Ho,Hodzo,85
+NG-000259,zakaria,Daniel,yakuub,M,25-Nov-16,,233593922594,,Northern,Tolon,,556
+NG-000037,Fatima,,Issah,F,07-Aug-91,,233278829474,GHA-425586389-3,Northern,Tolon,Wantugu,77
+NG-000207,Abdul,,seidu,M,31-Jul-15,,233502943038,,Northern,Tolon,Wantugu,457
+NG-000269,Asante,Akua,Mrcy,M,13-Jan-99,,233547304087,,Ashanti,Ejisu,Besease,584
+NG-000282,ama,,boateng,F,06-Aug-10,,233572893352,,Greater Accra,Kpone-Katamanso,Kakasunanka,615
+NG-000357,Kwabena,,Ofori,M,16-Nov-10,,233599433219,,Ashanti,Ejisu,Ejisu,790
+NG-000144,brahim,,Sulemana,M,01-Oct-24,,233553770135,,Northern,Tolon,Nyankpala,335
+NG-000373,gifty,Afua,mensah,F,05-May-23,,233268200891,,Central,Cape Coast,Amamoma,837
+NG-000347,afua,gifty,Ofori,F,14-Aug-15,,233268274855,,Ashanti,Ejisu,Onwe,773
+NG-000340,kodzo,,fiadzigbey,M,20-Jul-09,,,,Volta,Ho,Klefe,760
+NG-000311,amina,,mahama,F,01-Jan-66,,233273476579,,Northern,Tolon,Tolon,677
+NG-000115,Akua,patience,nkrumah,F,14-Jan-15,,2.33574E+11,,Ashanti,Ejisu,Besease,254
+NG-000342,Naa Kai,,Aryee,F,05-Aug-68,,233269483262,,Greater Accra,Kpone-Katamanso,Kakasunanka,764
+NG-000187,kwadwo,francis,Mensah,M,24-Aug-70,,2.33578E+11,,Ashanti,Ejisu,Kwamo,404
+NG-000292,Darko,Adwoa,Mercy,F,,,233247221803,,Central,Cape Coast,Amamoma,632
+NG-000329,mohammed,,Fuseini,M,29-Mar-52,,233550388121,,Northern,Tolon,Wantugu,725
+NG-000395,Joye,Afua,Nkrumah,F,19-Sep-58,,233591917604,GHA-046045464-7,Central,Cape Coast,Ekon,882
+NG-000066,adwoa,,Asante,M,04-Sep-67,,233507867535,,Greater Accra,Kpone-Katamanso,Zenu,137
+NG-000167,francis,kofi,fiadzigbey,M,09-Apr-04,,,,Volta,Ho,Akrofu,373
+NG-000068,Kofi,,asante,M,29-Sep-17,,233507867535,,Greater Accra,Kpone-Katamanso,ZENU,139
+NG-000024,Kwaku,,kusi,M,,2,233548438453,,Ashanti,Ejisu,Kwamo,57
+NG-000075,Akua,,Antwi,F,02-Oct-13,,233547615223,,Central,Cape Coast,Ekon,149
+NG-000192,aba,,bonsu,F,,5,233574881584,,Central,Cape Coast,Abura,414
+NG-000285,Mercy,abla,agbenyega,F,05-May-15,,233544130129,,Volta,Ho,Hodzo,618
+NG-000154,Zakaria,,Abubakar,M,,,233509206173,,Northern,Tolon,Nyankpala,349
+NG-000370,Danny,,ametefe,M,21-Sep-09,,233201406554,,Volta,Ho,Klefe,825
+NG-000241,Mohammed,,salifu,M,01-Jan-25,,233555899261,,Northern,Tolon,Tolon,521
+NG-000059,kwame,,Tsikata,M,26-Dec-09,,,,Greater Accra,Kpone-Katamanso,Kakasunanka,123
+NG-000280,Kumah,kodzo,isaac,M,01-Jan-09,,233247562251,,Volta,Ho,Akrofu,611
+NG-000391,rahinatu,Fatima,Abubaiar,F,20-Sep-11,,233268764304,,Northern,Tolon,Nyankpala,877
+NG-000175,ibrahim,,yakubu,M,01-Jan-69,,2.33507E+11,GHA-865148698-5,Northern,Tolon,wantugu,385
+NG-000308,Patience,Yaa,ansah,F,04-May-23,,233590757228,,Ashanti,Ejisu,Kwamo,673
+NG-000222,Amina,,sulemana,F,04-Dec-59,,233243674344,,Northern,Tolon,Tolon,485
+NG-000227,salamatu,,Iddrisu,F,11-Mar-09,,233277936763,,Northern,Tolon,NYANKPALA,495
+NG-000073,Kwaku,,antwi,M,11-May-88,,233547615223,,Central,Cape Coast,Ekon,147
+NG-000014,akosua,elizabeth,darko,F,05-Mar-23,,233574355235,,Central,Cape Coast,Amamoma,35
+NG-000206,seidu,,seidu,M,14-Aug-21,,233572456650,,Northern,Tolon,Wantugu,455
+NG-000319,Elizabeth,yaa,Kusi,F,01-Jul-76,,233592775201,GHA-392032485-0,Ashanti,Ejisu,,695
+NG-000128,Mercy,,acheampong,F,05-Jan-20,,233595222025,,Central,Cape Coast,ABURA,287
+NG-000338,Naa Dudei,,Lartey,F,19-May-81,,233578323604,GHA-104266859-1,Greater Accra,Kpone-Katamanso,Appolonia,751
+NG-000208,Memuna,amina,alhassan,F,18-Jun-58,,233244411576,,Northern,Tolon,Nyankpala,459
+NG-000275,Akosua,,Friepong,F,03-Apr-77,,,,Greater Accra,Kpone-Katamanso,Kpone,596
+NG-000053,ebenezer,Kwasi,Osei,M,01-Jan-22,,233241113682,,Greater Accra,Kpone-Katamanso,Zenu,110
+NG-000434,Salamatu,,alhassan,F,02-Nov-24,,233207938054,,Ashanti,Ejisu, Besease ,986
+NG-000117,akwasi,Richard,Nkrumah,M,,8,,,Ashanti,Ejisu,Besease,257
+NG-000436,Ekua,,badu,F,18-Mar-59,,233501022393,,Greater Accra,Kpone-Katamanso,Zenu,990
+NG-000246,Seidu,abdul,Alhassan,M,24-May-16,,233506370392,,Northern,Tolon,Nyankpala,527
+NG-000204,amina,,fuseini,F,19-Dec-20,,233572269322,,Northern,Tolon, Kpendua ,447
+NG-000183,graie,adzo,kumah,F,24-Jun-24,,233591877067,,Volta,Ho,Hodzo,398
+NG-000339,Kwasi,,Acheampong,M,01-Jan-17,,,,Ashanti,Ejisu,Kwamo,755
+NG-000398,Patience,Akua,osei,F,01-Jan-11,,233553182364,,Ashanti,Ejisu,Besease,890
+NG-000084,Zenabu,Ramatu,iddrisu,F,22-Apr-16,,233550568697,,Northern,Tolon, Tolon ,165
+NG-000077,Fiadzigbey,Elizabeth,yawa,F,19-Dec-13,,2.33595E+11,,Volta,Ho, Akrofu ,153
+NG-000164,Adzah,akossiwa,elizabeth,F,14-May-17,,2.33557E+11,,Greater Accra,Kpone-Katamanso,Zenu,368
+NG-000244,Adjoa,,kusi,F,10-Feb-14,,233591649783,,Greater Accra,Kpone-Katamanso,Zenu,524
+NG-000008,adjei,Ama,Comfort,F,30-Dec-17,,233241179699,,Central,Cape Coast,Ekon,17
+NG-000114,kwasi,,nkrumah,M,05-Aug-62,,233574273309,GHA-981019797-1,Ashanti,Ejisu,Besease,253
+NG-000040,Richard,kwaku,frimpong,M,29-May-74,,233507961365,,Central,Cape Coast,Ekon,82
+NG-000157,Owusu,richard,yaw,M,07-Feb-13,,233248612831,,Ashanti,Ejisu,Kwamo,356
+NG-000262,Comfrot,akosua,Danso,F,02-Jul-17,,233591178208,,Central,Cape Coast,Amamoma,567
+NG-000236,nkrumah,,Akosua,F,05-Jul-26,,,GHA-459657992-1,Central,Cape Coast,Ekon,513
+NG-000091,Elizabeth,afua,agyeman,F,27-Mar-09,,233246138341,,Ashanti,Ejisu,KWAMO,179
+NG-000133,Akossiwa,,Kumah,F,15-Mar-09,,233202833994,,Volta,Ho,Hodzo,296
+NG-000182,Kofi,,Ofori,M,09-Aug-90,,233508903545,GHA-676468196-4,Ashanti,Ejisu,Onwe,394
+NG-000437,Yeboah,,emmanuel,M,09-May-14,,233241784585,,Greater Accra,Kpone-Katamanso,Zenu,991
+NG-000179,Issah,,Yakobu,M,08-Sep-17,,233204083170,,Northern,Tolon,Wantugu,389
+NG-000385,Yaw,,Yeboah,M,05-Nov-09,,233554313818,,Greater Accra,Kpone-Katamanso,Appolonia,862
+NG-000088,daniel,komla,Adzah,M,24-Oct-61,,233244621215,,Volta,Ho,Klefe,174
+NG-000324,Badu,,adwoa,F,14-Sep-26,,2.33270E+11,,Central,Cape Coast,Amamoma,706
+NG-000425,Kingsuey,kwasi,yeboah,M,01-May-22,,233503974308,,Central,Cape Coast,Amamoma,960
+NG-000325,zenabu,,salifu,F,05-Sep-70,,233591726495,,Northern,Tolon,Tolon,711
+NG-000300,akossiwa,,Tsikata,F,26-Aug-90,,2.33274E+11,,Greater Accra,Kpone-Katamanso,Zenu,647
+NG-000101,samuel,,Dzokoto,M,22-Nov-88,,,GHA-899078236-9,Greater Accra,Kpone-Katamanso,,210
+NG-000301,ibrahim,,mahama,M,21-Jun-13,,233208996777,,Northern,Tolon,Tolon,652
+NG-000005,elizabeth,ama,ofori,F,02-Jul-16,,233274830794,,Greater Accra,Kpone-Katamanso,Appolonia,9
+NG-000185,Vidda,Yaa,Antwi,F,18-Nov-82,,233556104839,,Central,Cape Coast,Kakumdo,400
+NG-000327,ramatu,,Iddrisu,F,08-Apr-09,,233547461258,,Northern,Tolon,Nyankpala,722
+NG-000279,vida,afi,Kumah,F,01-Jan-20,,233597284905,,Volta,Ho,Akrofu,607
+NG-000266,Vida,Akua,bonsu,F,16-Jun-54,,233543645193,GHA-820741204-2,Ashanti,Ejisu,Onwe,581
+NG-000281,Afua,,Asante,F,24-Feb-50,,233245719279,GHA-591521395-3,Greater Accra,Kpone-Katamanso,Kakasunanka,613
+NG-000310,abla,,kpodo,F,08-Jun-54,,233267765901,,Volta,Ho,Klefe,675
+NG-000103,abena,grace,owusu,F,,74,233505679902,GHA-934688628-6,Central,Cape Coast,Abura,214
+NG-000132,kwaku,,Kumah,M,29-Nov-17,,233202833994,,Volta,Ho,Hodzo,295
+NG-000194,Naa Dedei,,ashong,F,,69,2.33500E+11,,Greater Accra,Kpone-Katamanso,Appolonia,419
+NG-000044,Fatima,,abubakar,F,11-Dec-93,,233597371871,,Northern,Tolon,Wantugu,91
+NG-000122,Seidu,,salifu,M,06-Nov-70,,233593239399,,Northern,Tolon,,272
+NG-000417,adwoa,,Owusu,F,09-Mar-81,,233200263919,,Ashanti,Ejisu,Kwamo,939
+NG-000287,Abubakar,,memuna,F,10-Mar-81,,2.33501E+11,GHA-117895658-9,Northern,Tolon,Kpendua,620
+NG-000190,Naa Dedei,,addo,F,23-Jul-79,,233240638634,,Greater Accra,Kpone-Katamanso,Kakasunanka,409
+NG-000263,richard,Kwabena,Danso,M,,,233551754955,,Central,Cape Coast,Amamoma,568
+NG-000095,Ibrahim,,Yakubu,M,09-May-26,,,,Northern,Tolon,Wantugu,196
+NG-000295,Aku,Grace,kpodo,F,22-Feb-12,,233597370986,,Central,Cape Coast,Ekon,636
+NG-000258,Salamatu,mariama,yakuau,F,12-Apr-26,,233593922594,,Northern,Tolon,Kpendua,555
+NG-000368,mercy,,Fiadzigbey,F,22-May-16,,2.33262E+11,,Greater Accra,Kpone-Katamanso,Kakasunanka,819
+NG-000076,isaac,kwaku,opoku,F,26-Jan-72,,233266705587,GHA-080729232-6,Ashanti,Ejisu,Onwe,151
+NG-000029,akua,,Gyamfi,F,18-Jul-18,,233595229033,,Volta,Ho,SOKODE,63
+NG-000400,fiadzigbey,,isaac,M,20-Jun-13,,233504227129,,Volta,Ho,Sokode,897
+NG-000082,Abla,,ametefe,F,15-Dec-09,,233549202319,,Volta,Ho,Klefe,162
+NG-000218,Yaa,,Gyamfi,F,31-Jul-75,,233243810021,,Central,Cape Coast,Abura,478
+NG-000107,amma,,ofori,F,02-Mar-91,,233504071039,,Ashanti,Ejisu, Ejisu ,228
+NG-000142,Mariama,,sulemana,F,,,233553214681,,Northern,Tolon,Nyankpala,332
+NG-000303,lamptey,,Naa Kai,F,14-Mar-20,,233505058604,,Greater Accra,Kpone-Katamanso,Kpone,661
+NG-000249,Kwaku,,Acheampong,M,,15,233544705846,,Central,Cape Coast,Abura,532
+NG-000431,ayishatu,,Salifu,F,30-May-86,,233200795757,,Northern,Tolon,Nyankpala,975
+NG-000397,linda,Afua,Asante,F,01-Jan-18,,233553182364,,Ashanti,Ejisu,Besease,889
+NG-000270,Abla,gifty,Kpodo,F,01-Jan-95,,233556911276,,Volta,Ho,Hodzo,585
+NG-000055,Jojo,,adjei,M,08-Jul-68,,233206303867,,Central,Cape Coast,Amamoma,113
+NG-000072,Zenau,,alhassan,F,24-Apr-80,,,GHA-792679582-6,Northern,Tolon,KPENDUA,145
+NG-000100,joe,Kofi,asante,M,01-Jan-17,,233270456987,,Ashanti,Ejisu,Kwamo,204
+NG-000139,Patience,Naa Adjeley,aryee,F,11-Aug-97,,233204513135,,Greater Accra,Kpone-Katamanso,Kakasunanka,315
+NG-000152,rahinatu,,abubkar,F,12-Sep-95,,233509206173,GHA-159903475-2,Northern,Tolon,Nyankpala,347
+NG-000405,kwaku,,Acheampong,M,31-Jul-13,,233590467007,,Central,Cape Coast,Kakumdo,908
+NG-000043,comfort,Akossiwa,Agbenyega,F,16-May-54,,233550146048,,Volta,Ho,Hodzo,86
+NG-000203,abubakar,,Fuseini,M,14-Feb-56,,233572269322,GHA-161880709-4,Northern,Tolon,Kpendua,444
+NG-000126,Grace,linda,Ashong,F,09-Nov-15,,233578803152,,Greater Accra,Kpone-Katamanso,Appolonia,284
+NG-000335,naa ayeley,joyce,Ashong,F,17-Jun-18,,2.33265E+11,,Greater Accra,Kpone-Katamanso,Kakasunanka,744
+NG-000245,memuna,,alhassan,F,08-Dec-99,,2.33506E+11,,Northern,Tolon,Nyankpala,526
+NG-000032,Mercy,abla,Fiadzigbey,F,25-Sep-12,,233573413086,GHA-537520296-7,Greater Accra,Kpone-Katamanso,Zenu,67
+NG-000078,Adzo,,kpodo,F,28-May-12,,233595091807,,Volta,Ho,Akrofu,154
+NG-000257,zakari,,Yakbu,M,30-Jul-18,,2.33594E+11,,Northern,Tolon,Kpendua,553
+NG-000159,Joseph,kwabena,mensah,M,14-Sep-54,,233540900337,GHA-670274092-8,Central,Cape Coast,Ekon,358
+NG-000134,Esther,afi,ahiable,F,10-Oct-14,,233241462940,,Volta,Ho,Akrofu,299
+NG-000240,ayishetu,Fatima,salifu,F,03-Apr-80,,233271350600,,Northern,Tolon,Tolon,518
+NG-000328,Linda,aku,Gbedemah,F,19-May-82,,233502140010,,Volta,Ho,Klefe,724
+NG-000176,Zenabu,,abubakar,F,01-Jan-68,,233501106455,,Northern,Tolon,Wantugu,386
+NG-000071,mariam,,iddrisu,F,,3,233598517849,,Northern,Tolon,,144
+NG-000375,prince,Kwabena,Mensah,M,03-Dec-24,,233597796711,,Central,Cape Coast,Ekon,840
+NG-000001,Mohammed,Abubakar,Mahama,M,,59,233549245038,GHA-887825707-9,Northern,Tolon,nyankpala,1
+NG-000349,Afua,,nkrumah,F,10-Sep-10,,233543529669,,Ashanti,Ejisu,Kwamo,775
+NG-000233,Kwami,,tsikata,M,14-Mar-20,,233272688113,,Greater Accra,Kpone-Katamanso,Appolonia,503
+NG-000153,Hawa,rahinatu,Abubakar,F,27-Sep-19,,233509206173,,Northern,Tolon,Nyankpala,348
+NG-000216,Agyeman,Joyce,Abena,F,,,233267143479,,Central,Cape Coast,amamoma,472
+NG-000363,kodzo,,Kpodo,M,02-Mar-81,,233549760633,,Greater Accra,Kpone-Katamanso,Kakasunanka,800
+NG-000355,Yaa,,Ofori,F,12-Dec-19,,2.33599E+11,,Ashanti,Ejisu,Ejisu,788
+NG-000198,Akua,gifty,antwi,F,21-Dec-16,,233574587801,GHA-061458205-6,Central,Cape Coast,Abura,427
+NG-000196,nii armah,,Ashong,M,16-Jul-09,,233500029039,,Greater Accra,Kpone-Katamanso,Appolonia,421
+NG-000323,Yaa,Mercy,agyeman,F,,,233557471376,GHA-136258973-4,Central,Cape Coast,Amamoma,705
+NG-000403,akossiwa,,agbeko,F,,1,233241063151,,Greater Accra,Kpone-Katamanso,,902
+NG-000260,Nii Laote,,lamptey,M,19-Jun-93,,,,Greater Accra,Kpone-Katamanso,Appolonia,558
+NG-000151,Kwame,,Badu,M,03-Sep-22,,233273420206,,Central,Cape Coast,Amamoma,346
+NG-000062,Abla,vida,Gbedemah,F,01-Jul-14,,,,Greater Accra,Kpone-Katamanso,Kpone,132
+NG-000224,nii lante,,quarshie,M,14-Jun-72,,233553894943,,Greater Accra,Kpone-Katamanso,Zenu,488
+NG-000283,Kofi,daniel,boateng,M,01-Jan-16,,233572893352,,Greater Accra,Kpone-Katamanso,KAKASUNANKA,616
+NG-000200,Nii Armah,Samuel,Odoi,M,02-Dec-14,,,,Greater Accra,Kpone-Katamanso,ZENU,439
+NG-000191,Ado,Mercy,naa dedei,F,14-Oct-84,,233240638634,GHA-547403717-6,Greater Accra,Kpone-Katamanso,kakasunanka,410

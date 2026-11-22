@@ -49,8 +49,9 @@ class Category:
     def comparison(self) -> Comparison:
         return build_comparison(
             self.name,
+            "category",
             self._value,
-            [(cll.ExactMatchLevel(self._value, term_frequency_adjustments=True), "same")],
+            [(cll.ExactMatchLevel(self._value, term_frequency_adjustments=True), "same", "same")],
         )
 
     def blocking_keys(self) -> list[BlockingKey]:

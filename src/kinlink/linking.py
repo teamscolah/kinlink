@@ -1,14 +1,14 @@
 from __future__ import annotations
 
-import logging
+import math
+from collections.abc import Callable
 from dataclasses import dataclass
 from itertools import combinations
 from typing import TYPE_CHECKING
 
 import pandas as pd
-from splink import DuckDBAPI, Linker, SettingsCreator, block_on
+from splink import Linker, block_on
 
-from kinlink.config import Thresholds
 from kinlink.fields import BlockingKey, Comparison, FieldType, Strength
 
 if TYPE_CHECKING:
@@ -31,19 +31,22 @@ class BlockingPlan:
         return block_on(*(key.column for key in self.keys))
 
 
-@dataclass(frozen=True)
-class LinkResult:
-    pairs: pd.DataFrame
-    clusters: pd.DataFrame
+# A coarse key whose commonest value covers this share of records (sex, a single region) makes
+# blocks too big: at 100,000 records "same name sound + same sex" made 93% of all candidate pairs.
+MAX_COARSE_SHARE = 0.2
 
 
-def standardise(fields: list[FieldType], records: pd.DataFrame, id_column: str) -> pd.DataFrame:
-    parts = [record_field.standardise(records) for record_field in fields]
-    return pd.concat([records[[id_column]].rename(columns={id_column: UNIQUE_ID}), *parts], axis=1)
-
-
-def blocking_plans(fields: list[FieldType]) -> list[BlockingPlan]:
+def blocking_plans(
+    fields: list[FieldType], coarse_shares: dict[str, float] | None = None
+) -> list[BlockingPlan]:
     keyed = [(f.name, key) for f in fields for key in f.blocking_keys()]
+    if coarse_shares is not None:
+        keyed = [
+            (name, key)
+            for name, key in keyed
+            if key.strength is not Strength.COARSE
+            or coarse_shares.get(key.column, 1.0) <= MAX_COARSE_SHARE
+        ]
     alone = (Strength.IDENTIFIER, Strength.STRONG)
     plans = [
         BlockingPlan((key,), frozenset({name})) for name, key in keyed if key.strength in alone
@@ -59,43 +62,74 @@ def blocking_plans(fields: list[FieldType]) -> list[BlockingPlan]:
     return plans
 
 
-def link(
-    fields: list[FieldType],
-    records: pd.DataFrame,
-    id_column: str,
-    thresholds: Thresholds,
-    seed: int = 7,
-) -> LinkResult:
-    plans = blocking_plans(fields)
-    if not plans:
-        raise ValueError("the fields give no way to find candidate pairs; add a name, phone or id")
-    comparisons = {record_field.name: record_field.comparison() for record_field in fields}
-    settings = SettingsCreator(
-        link_type="dedupe_only",
-        comparisons=[comparison.splink for comparison in comparisons.values()],
-        blocking_rules_to_generate_predictions=[plan.rule() for plan in plans],
-        retain_matching_columns=True,
-        retain_intermediate_calculation_columns=True,
-    )
-    linker = Linker(
-        DuckDBAPI().register(standardise(fields, records, id_column)),
-        settings,
-        log_level=logging.ERROR,
-    )
-    _train(linker, plans, set(comparisons), seed)
-    predictions = linker.inference.predict(threshold_match_probability=thresholds.review)
-    clusters = linker.clustering.cluster_pairwise_predictions_at_threshold(
-        predictions, threshold_match_probability=thresholds.review
-    )
-    return LinkResult(
-        pairs=_explain(predictions.as_pandas_dataframe(), comparisons),
-        clusters=clusters.as_pandas_dataframe()[[UNIQUE_ID, "cluster_id"]].rename(
-            columns={UNIQUE_ID: "record_id"}
-        ),
-    )
+def tighten(
+    plans: list[BlockingPlan], count: Callable[[BlockingPlan], int], budget: int
+) -> tuple[list[BlockingPlan], list[str]]:
+    """Replace each rule that makes more than `budget` candidate pairs with narrower ones.
+
+    A rule is narrowed by adding a coarse key from another field (name + birth year + village)
+    or by using a key's finer form (name + full birth date; all name sounds alike + birth year),
+    which still find people whose village differs or is blank. Narrower rules still over budget
+    are left out.
+    """
+    coarse = {
+        key: _field_of(key)
+        for plan in plans
+        for key in plan.keys
+        if key.strength is Strength.COARSE
+    }
+    kept: dict[tuple[BlockingKey, ...], BlockingPlan] = {}
+    problems = []
+    for plan in plans:
+        if count(plan) <= budget:
+            kept.setdefault(plan.keys, plan)
+            continue
+        narrower = [
+            BlockingPlan((*plan.keys, key), plan.field_names | {name})
+            for key, name in coarse.items()
+            if name not in plan.field_names
+        ]
+        narrower += [
+            BlockingPlan(tuple(_finer(k) if k is key else k for k in plan.keys), plan.field_names)
+            for key in plan.keys
+            if key.finer or key.array_column
+        ]
+        fitting = [p for p in narrower if count(p) <= budget]
+        for p in fitting:
+            kept.setdefault(p.keys, p)
+        rule = " + ".join(sorted(plan.field_names))
+        problems.append(
+            f"matching on {rule} alone made too many candidate pairs, so it was narrowed"
+            if fitting
+            else f"matching on {rule} made too many candidate pairs and was left out"
+        )
+    return list(kept.values()), problems
 
 
-def _train(linker: Linker, plans: list[BlockingPlan], field_names: set[str], seed: int) -> None:
+def _field_of(key: BlockingKey) -> str:
+    return key.column.rsplit("__", 1)[0]
+
+
+def _finer(key: BlockingKey) -> BlockingKey:
+    # An exploded key (any shared name sound) narrows to its whole value (all sounds alike).
+    if key.array_column:
+        return BlockingKey(key.column, key.strength)
+    return BlockingKey(key.finer, key.strength)
+
+
+def strongest_level_weights(model: dict) -> dict[str, float]:
+    weights = {}
+    for comparison in model["comparisons"]:
+        strongest = next(
+            level for level in comparison["comparison_levels"] if not level.get("is_null_level")
+        )
+        m, u = strongest.get("m_probability"), strongest.get("u_probability")
+        if m and u:
+            weights[comparison["output_column_name"]] = round(math.log2(m / u), 2)
+    return weights
+
+
+def train(linker: Linker, plans: list[BlockingPlan], field_names: set[str], seed: int) -> None:
     deterministic = _deterministic_rules(plans)
     if deterministic:
         # These rules miss any match with a typo in a key: on the synthetic benchmark they find 47%.
@@ -130,7 +164,7 @@ def _training_rank(plan: BlockingPlan) -> int:
     return 2
 
 
-def _explain(predictions: pd.DataFrame, comparisons: dict[str, Comparison]) -> pd.DataFrame:
+def explain(predictions: pd.DataFrame, comparisons: dict[str, Comparison]) -> pd.DataFrame:
     pairs = pd.DataFrame(
         {
             "id_l": predictions[f"{UNIQUE_ID}_l"].astype(str),

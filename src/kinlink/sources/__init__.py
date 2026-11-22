@@ -1,12 +1,11 @@
 from __future__ import annotations
 
+from importlib import import_module
 from typing import Any
 
 from kinlink.config import ConfigError, SourceSpec
 from kinlink.sources.base import FILE_COLUMN, Source, SourceData, SourceError
 from kinlink.sources.csv_source import CsvSource
-from kinlink.sources.mongo_source import MongoSource
-from kinlink.sources.mysql_source import MySqlSource
 from kinlink.sources.uploads import UploadStore
 
 
@@ -19,16 +18,30 @@ def build_source(spec: SourceSpec, uploads: UploadStore) -> Source:
         _allow(options, {"url", "table", "query"})
         if bool(options.get("table")) == bool(options.get("query")):
             raise ConfigError("mysql source needs either 'table' or 'query'")
-        return MySqlSource(_need(options, "url"), options.get("table"), options.get("query"))
+        mysql_source = _driver("kinlink.sources.mysql_source", "mysql")
+        return mysql_source.MySqlSource(
+            _need(options, "url"), options.get("table"), options.get("query")
+        )
     if spec.type == "mongodb":
         _allow(options, {"uri", "database", "collection", "filter"})
-        return MongoSource(
+        mongo_source = _driver("kinlink.sources.mongo_source", "mongodb")
+        return mongo_source.MongoSource(
             _need(options, "uri"),
             _need(options, "database"),
             _need(options, "collection"),
             dict(options.get("filter") or {}),
         )
     raise ConfigError(f"unknown source type '{spec.type}'; use csv, mysql or mongodb")
+
+
+def _driver(module: str, extra: str) -> Any:
+    # Database drivers are optional so the CSV-only install stays small and runs on more platforms.
+    try:
+        return import_module(module)
+    except ImportError as error:
+        raise ConfigError(
+            f"the {extra} source needs its driver: pip install 'kinlink[{extra}]'"
+        ) from error
 
 
 def _allow(options: dict[str, Any], allowed: set[str]) -> None:

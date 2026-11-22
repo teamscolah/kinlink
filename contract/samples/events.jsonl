@@ -1,0 +1,6 @@
+{"event": "started", "contract": 1, "version": "0.2.0"}
+{"event": "reading", "records": 91}
+{"event": "learning"}
+{"event": "learned", "weights": {"name": 5.51, "phone": 5.25, "village": 4.87, "birth": 7.62, "ghana_card": 6.29}}
+{"event": "comparing", "part": 1, "of": 1}
+{"event": "done", "records": 91, "pairs": 22, "auto": 17, "review": 5, "seconds": 0.577, "problems": []}

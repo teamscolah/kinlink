@@ -18,9 +18,15 @@ Thanks for helping. The most useful contributions right now are:
 ## Checks
 
 ```bash
-.venv/bin/ruff check src tests
-.venv/bin/ruff format --check src tests
+.venv/bin/ruff check src tests contract benchmarks
+.venv/bin/ruff format --check src tests contract benchmarks
 .venv/bin/pytest
 ```
 
 The MySQL and MongoDB tests need Docker. Skip them with `-m "not containers"`.
+
+## Releasing
+
+1. Set the version in `pyproject.toml` and add a `## <version>` section to `CHANGELOG.md`.
+2. Run `python benchmarks/run.py` and update the results table in the README.
+3. Tag the release commit `v<version>` and push the tag. The *Image and release* workflow checks the tag matches the version, pushes the multi-architecture image to `ghcr.io/teamscolah/kinlink`, and creates the GitHub release with the wheel and the changelog section.

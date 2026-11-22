@@ -26,15 +26,29 @@ class BlockingKey:
     column: str
     strength: Strength
     array_column: str | None = None
+    finer: str | None = None
 
 
 @dataclass(frozen=True)
 class Comparison:
     splink: cl.CustomComparison
     labels: tuple[str, ...]
+    levels: tuple[ComparisonLevelCreator, ...] = ()
+    name: str = ""
+    codes: tuple[str, ...] = ()
 
     def label(self, gamma: int) -> str:
         return "missing" if gamma < 0 else self.labels[gamma]
+
+    def exact_only(self) -> Comparison:
+        null, strongest, otherwise = self.levels[0], self.levels[1], self.levels[-1]
+        return Comparison(
+            cl.CustomComparison([null, strongest, otherwise], output_column_name=self.name),
+            ("different", self.labels[-1]),
+            (null, strongest, otherwise),
+            self.name,
+            (f"{self.codes[-1].split('.')[0]}.different", self.codes[-1]),
+        )
 
 
 class FieldType(Protocol):
@@ -50,13 +64,18 @@ class FieldType(Protocol):
 
 def build_comparison(
     name: str,
+    kind: str,
     null_column: str,
-    levels: list[tuple[ComparisonLevelCreator, str]],
-    else_label: str = "different",
+    levels: list[tuple[ComparisonLevelCreator, str, str]],
+    otherwise: tuple[str, str] = ("different", "different"),
 ) -> Comparison:
-    creators = [cll.NullLevel(null_column), *(level for level, _ in levels), cll.ElseLevel()]
-    labels = (else_label, *(label for _, label in reversed(levels)))
-    return Comparison(cl.CustomComparison(creators, output_column_name=name), labels)
+    """Levels run strongest first, each with a label in words and a code stable across releases."""
+    creators = [cll.NullLevel(null_column), *(level for level, _, _ in levels), cll.ElseLevel()]
+    labels = (otherwise[0], *(label for _, label, _ in reversed(levels)))
+    codes = tuple(f"{kind}.{code}" for code in (otherwise[1], *(c for _, _, c in reversed(levels))))
+    return Comparison(
+        cl.CustomComparison(creators, output_column_name=name), labels, tuple(creators), name, codes
+    )
 
 
 def joined_text(records: pd.DataFrame, columns: tuple[str, ...]) -> pd.Series:

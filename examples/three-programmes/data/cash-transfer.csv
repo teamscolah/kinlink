@@ -1,0 +1,473 @@
+record_id,first_name,other_names,surname,sex,date_of_birth,age,phone,ghana_card,region,district,village,true_person_id
+CT-000061,Zenabu,,Alhassan,F,,,0242379219,GHA-792679582-6,Northern,Tolon,Kpendua,145
+CT-000274,Francis,Kofi,Adzah,M,02/12/2011,,0598917592,,Volta,Ho,Sokode,572
+CT-000143,Kwaku,,Kumah,M,29/11/2017,,0202833994,,Volta,Ho,Hodzo,295
+CT-000293,Akossiwa,,Kuamh,F,01/05/2022,,0597284905,,Volta,Ho,Akrofu,610
+CT-000250,Mariama,,Salfiu,F,07/06/2010,,0555899261,,Northern,Tolon,Tolon,520
+CT-000149,Elizabeth,Akosua,Nkrumah,F,09/05/1975,,0597408097,GHA-270506457-0,Ashanti,Ejisu,Ejisu,305
+CT-000233,Ramatu,,Sulemana,F,28/08/1957,,,,Northern,Tolon,Tolon,484
+CT-000046,Abena,Joyce,Adjei,F,02/10/2012,,0206303867,,Central,Cape Coast,Amamoma,116
+CT-000207,Zenabu,,Salifu,F,01/01/2019,,0544165652,,Northern,Tolon,Wantugu,433
+CT-000471,Amina,,Sulemana,F,03/10/2024,,0276639030,,Northern,Tolon,Tolon,999
+CT-000145,Gifty,,Ahiable,F,09/11/2012,,0241462940,,Volta,Ho,Akrofu,301
+CT-000441,Kofi,,Darko,M,01/01/1950,,0262868735,GHA-248591426-5,Ashanti,Ejisu,Kwamo,934
+CT-000169,Fatimah,,Salifu,F,13/02/2000,,0245272518,GHA-762953845-3,Northern,Tolon,Nyankpala,341
+CT-000033,Fatimah,,Issah,F,07/08/1991,,0278829474,GHA-425586389-3,Northern,Tolon,Wantugu,77
+CT-000095,Adwoa,,Sarpong,F,24/05/2004,,0576847167,,Ashanti,Ejisu,Onwe,206
+CT-000454,Francis,Yaw,Bonsu,F,06/08/2020,,0277652481,,Greater Accra,Kpone-Katamanso,Kpone,969
+CT-000118,Kwadwo,,Bonsu,M,20/02/1989,,0505920992,GHA-435028744-6,Ashanti,Ejisu, Kwamo ,243
+CT-000363,Cofmort,Afua,Boateng,F,16/10/1998,,0262688814,,Central,Cape Coast,Amamoma,782
+CT-000074,Yaaba,,Osei,F,01/01/1976,,0260574465,,Central,Cape Coast,,173
+CT-000364,Fatima,Mariama,Abubakar,F,04/12/2024,,0500878870,,Northern,Tolon,Tolon,785
+CT-000465,Haaw,Memuna,Haruna,F,11/12/1969,,0207938054,,Ashanti,Ejisu,Besease,985
+CT-000427,Ama,Joyce,Acheampong,F,,10,0558826793,,Central,Cape Coast,Kakumdo,907
+CT-000218,Zenabu,,Mahama,F,30/09/2011,,0273562378,,Northern,Tolon,Tolon,451
+CT-000043,Naa Adjeley,,Kotey,F,24/08/2020,,0261447780,,Greater Accra,Kpone-Katamanso,Zenu,104
+CT-000140,Kingsley,Kwaku,Acheampong,M,15/08/2012,,0595222025,,Central,Cape Coast,Abura,290
+CT-000269,Kofi,,Danso,M,02/08/2024,,0551754955,,Central,Cape Coast,Amamoma,566
+CT-000161,Ramatu,,Fuseini,F,07/04/2019,,0548870948,,Northern,Tolon,Kpendua,326
+CT-000200,Adjowa,Esther,Owusu,F,08/01/2024,,0543588346,,Ashanti,Ejisu,Ejisu,417
+CT-000314,Naa Kai,,Lamptey,F,14/03/2020,,0505058604,,Greater Accra,Kpone-Katamanso,Kpone,661
+CT-000130,Muhammed,,Issah,M,16/05/2012,,0552320292,,Northern,Tolon, Tolon ,271
+CT-000310,Kwaku,Daniel,Appiah,M,14/08/1985,,0242670463,,Greater Accra,Kpone-Katamanso,Zenu,655
+CT-000026,Fiadzigbey,Akossiwa,Grace,F,,,0573413086,,Greater Accra,Kpone-Katamanso,Zenu,65
+CT-000236,Naa Kkai,,Quarshie,F,06/03/2024,,,,Greater Accra,Kpone-Katamanso,Zenu,490
+CT-000379,Afi,,Fiadzigbey,F,30/04/2010,,0261821012,,Greater Accra,Kpone-Katamanso,Kakasunanka,821
+CT-000333,Abena,,Kusi,F,03/04/2018,,0548988350,,Greater Accra,Kpone-Katamanso,Appolonia,709
+CT-000029,Akosua,Linda,Owusu,F,05/04/1981,,,,Ashanti,Ejisu,Kwamo,71
+CT-000241,Rahinatu,,Iddrisu,F,28/01/2010,,,,Northern,Tolon,Nyankpala,497
+CT-000246,Kwaku,,Nkrumah,M,19/01/2000,,0590071842,,Central,Cape Coast, Ekon ,511
+CT-000430,Afua,Linda,Yeboah,F,02/10/1989,,0270413189,,Ashanti,Ejisu,Ejisu,912
+CT-000308,Abla,,Gbedemah,F,21/08/1990,,0506743905,,Volta,Ho, Klefe ,643
+CT-000401,Abena,Grace,Yeboah,F,21/12/1976,,0541310008,,Greater Accra,Kpone-Katamanso,Appolonia,860
+CT-000463,Francis,Kwame,Ofori,M,12/12/2009,,0240392670,,Central,Cape Coast,Kakumdo,983
+CT-000248,Akosua,,Nkrumah,F,05/07/2026,,0262627718,GHA-459657992-1,Central,Cape Coast,Ekon,513
+CT-000323,Mohammed,Francis,Fuseini,M,21/07/2024,,0543426746,,Northern,Tolon,Tolon,678
+CT-000445,Elizabeth,Adzo,Ametefe,F,06/04/2009,,0546395377,,Volta,Ho,Sokode,946
+CT-000451,Ama,Joyce,Antwi,F,25/06/2011,,0594016960,,Ashanti,Ejisu,ejisu,964
+CT-000318,Fracnis,Yaw,Sarpong,M,,52,0594142269,GHA-752246714-8,Central,Cape Coast,Abura,669
+CT-000344,Darko,Yaa,Joyce,F,01/05/1952,,0594157262,,Central,Cape Coast,EKON,738
+CT-000141,Rahinatu,,Issah,F,27/03/1960,,0551208472,GHA-220505894-0,Northern,Tolon,WANTUGU,292
+CT-000342,Joyce,,Acheampong,F,03/09/1981,,0274208741,,Greater Accra,Kpone-Katamanso,,730
+CT-000330,Ayishetu,,Abubakar,F,25/08/2017,,0201967581,GHA-394916510-8,Northern,Tolon,Kpendua,703
+CT-000279,Mercy,Akua,Asante,F,13/01/1999,,0547304087,,Ashanti,Ejisu,Besease,584
+CT-000160,Salamatu,Mariama,Abubakar,F,19/05/1994,,0505983537,,Northern,Tolon,Kpendua,325
+CT-000059,Francis,Nii Armah,Ashong,M,06/02/1968,,0261445741,,Greater Accra,Kpone-Katamanso,Appolonia,141
+CT-000197,Naa Dedei,,Addo,F,14/10/1984,,,GHA-547403717-6,Greater Accra,Kpone-Katamanso,Kakasunanka,410
+CT-000076,Elizabeth,Afua,Agyeman,F,27/03/2009,,0246138341,,Ashanti,Ejisu,Kwamo,179
+CT-000285,Akosua,,Frimpong,F,03/04/1977,,0549836355,,Greater Accra,Kpone-Katamanso,Kpone,596
+CT-000376,Salamatu,,Mahama,F,03/11/2015,,0241034513,,Northern,Tolon,Kpendua,817
+CT-000002,Adwoa,,Opoku,F,18/08/2025,,0249682180,,Greater Accra,Kpone-Katamanso,Kakasunanka,3
+CT-000260,Amma,,Adzah,F,22/10/2005,,0578194711,,Volta,Ho,Sokode,542
+CT-000247,Yaa,Mercy,Nkrumah,F,01/01/2010,,0262627718,,Central,Cape Coast,Ekon,512
+CT-000116,Kwabena,,Kui,M,01/01/1973,,0591467430,GHA-384824829-6,Ashanti,Ejisu,Onwe,239
+CT-000204,Afua,Comfort,Antwi,F,01/01/2013,,0574587801,GHA-015910863-4,Central,Cape Coast, Abura ,428
+CT-000211,Nii Ramah,,Odoi,M,10/05/2018,,0551248813,,Greater Accra,Kpone-Katamanso,Zenu,438
+CT-000225,Mariam,,Alhassan,F,05/03/2010,,0541175307,,Northern,Tolon,Kpendua,468
+CT-000032,Rahinatu,,Issah,F,03/11/1990,,0278829474,,Northern,Tolon,Wantugu,76
+CT-000275,Kwabena,,Ofori,M,06/12/2022,,0556107165,,Ashanti,Ejisu,Kwamo,576
+CT-000031,Kwami,,Agbeko,M,12/01/2002,,0242108086,GHA-322497587-8,Volta,Ho,sokode,74
+CT-000106,Yakubu,,Issah,M,01/01/1959,,0596486934,,Northern,Tolon,Kpendua,222
+CT-000276,Linda,Ama,Darko,F,27/11/1954,,,,Ashanti,Ejisu,Onwe,580
+CT-000048,Afi,Mercy,Tsikata,F,16/01/2015,,0264433208,,Greater Accra,Kpone-Katamanso,Kakasunanka,121
+CT-000229,Salamatu,,Abubakar,F,01/01/1986,,0575644004,,Northern,Tolon,Nyankpala,476
+CT-000196,Patience,Ama,Agbenyega,F,03/11/1973,,0272378606,,Volta,Ho,Klefe,408
+CT-000188,Akossiwa,,Amegashie,F,13/06/2010,,0244805271,,Greater Accra,Kpone-Katamanso,Zenu,391
+CT-000156,Esther,Naa Ayeley,Aryee,F,18/02/1998,,,,Greater Accra,Kpone-Katamanso,Kakasunanka,316
+CT-000383,Memuna,,Salifu,F,04/12/1989,,0592616018,,Northern,Tolon,WANTUGU,829
+CT-000322,Mohammed,,Fuseini,M,01/02/1961,,0543426746,,Northern,Tolon,,676
+CT-000304,Kiingsley,,Bonsu,M,08/12/2024,,,,Central,Cape Coast,Ekon,638
+CT-000449,Abena,,Yeboah,F,20/04/1964,,0509941776,GHA-455607891-9,Central,Cape Coast,amamoma,957
+CT-000417,Patience,,Osei,F,02/03/2011,,0553182364,,Ashanti,Ejisu,Besease,890
+CT-000435,Fatima,Grace,Yakubu,F,05/12/2009,,0558214141,,Northern,Tolon,Kpendua,925
+CT-000230,Zakaria,,Abubakar,M,31/05/2023,,0505059478,,Northern,Tolon,nyankpala,477
+CT-000354,Kousi,,Fiadzigbey,M,12/09/2010,,0279416215,,Volta,Ho,Klefe,763
+CT-000228,Seidu,,Abubakar,M,27/11/1982,,0242876015,,Northern,Tolon,Nyankpala,475
+CT-000027,Aku,Gifty,Agbenyega,F,26/12/2012,,0573413086,,Greater Accra,Kpone-Katamanso,Zenu,66
+CT-000005,Joyce,Naa Kai,Okine,F,17/04/1971,,0276718312,,Greater Accra,Kpone-Katamanso,Kakasunanka,13
+CT-000088,Mariama,,Yakubu,F,24/08/1989,,0502344830,,Northern,Tolon,Wantugu,195
+CT-000114,Amina,Fatima,Salifu,F,09/05/2000,,0279281990,,Northern,Tolon,Kpendua,235
+CT-000303,Joyce,Yaa,Asante,F,11/01/1990,,0592580863,,Central,Cape Coast,Ekon,637
+CT-000324,Fatima,,Fuseini,F,25/04/2024,,0543426746,,Northern,Tolon,Tolon,679
+CT-000368,Hawa,,Ahassan,F,16/01/2024,,0572760141,,Northern,Tolon,Tolon,799
+CT-000109,Prince,Nii Ayi,Quaye,M,,3,0506377991,,Greater Accra,Kpone-Katamanso,Kpone,226
+CT-000096,Isaac,Kwame,Boateng,M,24/09/2016,,0576847167,,Ashanti,Ejisu,,207
+CT-000023,Kwasi,,Kusi,M,23/01/2011,,,,Ashanti,Ejisu,Kwamo,55
+CT-000462,Amma,Comfort,Ofori,F,03/09/2022,,0240392670,,Central,Cape Coast,Kakumdo,982
+CT-000206,Ayishetu,Zenabu,Iddrisu,F,19/04/1996,,0548136317,GHA-186634734-3,Northern,Tolon,Wantugu,431
+CT-000232,Zakaria,,Salifu,M,26/05/2004,,0548120594,,Northern,Tolon,Tolon,481
+CT-000058,Daniel,Kwasi,Asante,M,30/06/2024,,0507867535,,Greater Accra,Kpone-Katamanso,Zenu,138
+CT-000212,Nii Lante,,Odoi,M,29/06/2024,,0551248813,,Greater Accra,Kpone-Katamanso,ZENU,440
+CT-000332,Kwadwo,,Kusi,F,,,0548988350,,Greater Accra,Kpone-Katamanso,Appolonia,707
+CT-000249,Opoku,,Afua,F,04/02/2022,,0577168592,,Central,Cape Coast,AMAMOMA,516
+CT-000125,Eshter,Afi,Tsikata,F,28/09/1973,,0559857515,,Volta,Ho,Sokode,259
+CT-000172,Comfort,Afua,Sarpong,F,04/04/2025,,0540022020,,Ashanti,Ejisu,Onwe,353
+CT-000336,Grace,Akossiwa,Tsikata,F,04/01/1981,,0243893307,,Central,Cape Coast,AMAMOMA,715
+CT-000348,Nii Lante,,Lartey,M,13/06/1985,,0578323604,,Greater Accra,Kpone-Katamanso,Appolonia,750
+CT-000148,Nkrumah,,Yaw,M,11/10/1973,,0597408097,,Ashanti,Ejisu,Ejisu,304
+CT-000062,Amina,,Seidu,F,25/04/1988,,0544711116,,Northern,Tolon,Kpendua,146
+CT-000089,Kwaku,,Adjei,M,18/04/2001,,0209579628,,Ashanti,Ejisu,Kwamo,197
+CT-000327,Adwoa,,Agyeman,F,01/01/2020,,0245772780,,Ashanti,Ejisu,Kwamo,686
+CT-000216,Issah,,Mahama,M,01/01/1953,,0599102354,GHA-143805132-3,Northern,Tolon,Tolon,449
+CT-000258,Kwasie,Emmanuel,Amoah,M,08/01/2017,,0545563923,GHA-559327693-3,Central,Cape Coast,Ekon,539
+CT-000091,Yaw,Joseph,Asante,M,14/09/2023,,0203382652,,Ashanti,Ejisu,Kwamo,202
+CT-000235,Prince,Kwasi,Owusu,M,,,0598470979,GHA-677607457-7,Central,Cape Coast,Kakumdo,487
+CT-000072,Zakaria,,Iddrisu,M,01/01/1978,,0550568697,,Northern,Tolon,Tolon,164
+CT-000378,Afi,Esther,Fiadzigbey,F,08/08/2014,,0261821012,,Greater Accra,Kpone-Katamanso,Kakasunanka,820
+CT-000194,Elizabeth,Yaa,Antwi,F,,11,0559485445,,Central,Cape Coast,Kakumdo,403
+CT-000144,Esther,Afi,Ahiabble,F,10/10/2014,,,,Volta,Ho,Akrofu,299
+CT-000393,Quaye,,Naa Ayeeley,F,01/01/2015,,,,Greater Accra,Kpone-Katamanso,Kakasunanka,849
+CT-000240,Salamatu,,Iddrisu,F,11/03/2010,,0277936763,,Northern,Tolon,Nyankpala,495
+CT-000213,Abubakar,Samuel,Fuseini,M,01/01/1961,,0572269322,,Northern,Tolon,Kpendua,445
+CT-000208,Abubakar,,Salifu,M,09/02/2020,,0544165652,,Northern,Tolon,,434
+CT-000404,Isaac,Yaw,Amoah,M,27/02/2003,,0544188401,GHA-016419737-9,Ashanti,Ejisu,,866
+CT-000431,Prince,,Dzokoto,M,24/01/2020,,0207823635,,Volta,Ho,Klefe,914
+CT-000174,Abena,,Ofori,F,06/09/2022,,0248612831,,Ashanti,Ejisu,Kwamo,355
+CT-000424,Akossiwa,,Agbeko,F,15/03/2026,,0243166070,,Greater Accra,Kpone-Katamanso,Zenu,902
+CT-000051,Salifu,,Mariama,F,04/08/1986,,0265512216,,Northern,Tolon,Tolon,125
+CT-000317,Naa Okailey,Vida,Aryee,F,19/07/2016,,0264530655,,Greater Accra,Kpone-Katamanso,Appolonia,668
+CT-000428,Naa Ayeley,,Tetteh,F,,61,0261026522,,Greater Accra,Kpone-Katamanso, Zenu ,909
+CT-000384,Fatima,,Alhassan,F,01/12/2010,,0592616018,,Northern,Tolon,,830
+CT-000466,Yaakubu,,Haruna,M,17/08/2010,,0207938054,,Ashanti,Ejisu,,987
+CT-000030,Patience,,Owusu,F,11/04/2010,,0274655951,,Ashanti,Ejisu,Kwamo,72
+CT-000124,Kwasi,Richard,Nkrumah,M,,,0574273309,,Ashanti,Ejisu,Besease,257
+CT-000359,Afua,Gifty,Ofori,F,01/01/2015,,0268274855,,Ashanti,Ejisu,Onwe,773
+CT-000195,Linda,Akosua,Mensah,F,01/01/2024,,0543590806,,Ashanti,Ejisu,kwamo,406
+CT-000312,Akossiwa,,Amegashie,F,01/01/1984,,0506440176,GHA-905280578-5,Volta,Ho,Akrofu,658
+CT-000127,Alhassan,,Alhassan,M,01/07/1999,,0204217994,,Northern,Tolon,Tolon,265
+CT-000098,Mrcy,Abena,Kusi,F,29/07/2025,,0271725781,,Central,Cape Coast,AMAMOMA,212
+CT-000065,Samuel,,Kpodo,M,01/10/1971,,,,Volta,Ho,Akrofu,152
+CT-000381,Daniel,,Ametefe,M,21/09/2009,,0201406554,,Volta,Ho,,825
+CT-000264,Abubakar,Zakaria,Yakubu,M,30/10/2009,,0593922594,,Northern,Tolon,Kpendua,557
+CT-000321,Abla,,Kpodo,F,08/06/1954,,0267765901,,Volta,Ho,Klefe,675
+CT-000254,Yakubu,,Alhssan,M,13/08/2009,,0506370392,,Northern,Tolon,Nyankpala,529
+CT-000110,Ramatu,,Sulemana,F,01/01/1957,,0265402159,GHA-404799657-9,Northern,Tolon,Kpendua,227
+CT-000073,Emmanuel,Kofi,Tsikata,M,07/08/2020,,0575784955,,Volta,Ho,Hodzo,169
+CT-000006,Comfort,Akua,Adjei,F,06/10/1965,,0241179699,GHA-519513506-4,Central,Cape Coast,EKON,15
+CT-000415,Abubakar,,Haruna,M,01/01/2011,,0577679467,,Northern,Tolon,Nyankpala,887
+CT-000180,Ebenezer,Komla,Adazh,M,03/11/1964,,,,Greater Accra,Kpone-Katamanso,ZENU,366
+CT-000015,Darko,,Jojo,M,06/05/2013,,0574355235,,Central,Cape Coast,Amamoma,34
+CT-000147,Joyce,Afi,Fiadzigbey,F,25/08/1967,,0502505096,,Volta,Ho,Akrofu,303
+CT-000150,Ekua,,Nkrumah,F,27/11/2013,,0597408097,,Ashanti,Ejisu,Ejisu,306
+CT-000464,Kwadwo,,Ofori,M,25/09/2023,,0240392670,,Central,Cape Coast,Kakumdo,984
+CT-000178,Yawa,,Agbeko,F,07/10/2021,,,,Central,Cape Coast,Kakumdo,364
+CT-000039,Amina,,Yakubu,F,06/05/2013,,0596555380,,Northern,Tolon,KPENDUA,97
+CT-000411,Abdul,,Abubakar,M,10/08/2013,,0268764304,,Northern,Tolon,Nyankpala,878
+CT-000034,Gifty,Akosua,Acheampong,F,09/08/1992,,0273142594,,Greater Accra,Kpone-Katamanso,Appolonia,78
+CT-000372,Ama,,Badu,F,04/07/2026,,,,Greater Accra,Kpone-Katamanso,Kakasunanka,809
+CT-000459,Abdul,,Salifu,M,04/05/2022,,0200795757,,Northern,Tolon,Nyankpala,977
+CT-000360,Ama,Mercy,Gyamfi,F,20/01/2018,,0245204951,GHA-426921846-4,Ashanti,Ejisu,Kwamo,776
+CT-000306,Ama,,Asante,F,01/01/2021,,0592580863,,Central,Cape Coast,ekon,641
+CT-000222,Kossi,Emmanuel,Ahiable,M,,15,0264951693,GHA-777775853-0,Greater Accra,Kpone-Katamanso,Kakasunanka,462
+CT-000215,Gifty,,Gyamui,F,31/08/1988,,0597314746,,Central,Cape Coast,Kakumdo,448
+CT-000092,Francis,Kwasi,Asnte,M,12/10/2014,,0203382652,,Ashanti,Ejisu,KWAMO,203
+CT-000453,Isaac,Yaw,Antwi,M,19/03/2009,,0594016960,,Ashanti,Ejisu,Ejisu,966
+CT-000099,Kingsley,,Nkrumah,M,15/11/2018,,0271725781,,Central,Cape Coast,Amamoma,213
+CT-000198,Nii Kwei,,Addo,M,17/10/2025,,0240638634,GHA-603038961-9,Greater Accra,Kpone-Katamanso,,411
+CT-000155,Elizabeth,Abena,Frimpong,F,09/06/1998,,0558432725,,Ashanti,Ejisu,ejisu,311
+CT-000244,Kwami,,Tsikata,M,14/03/2019,,0272688113,,Greater Accra,Kpone-Katamanso,Appolonia,503
+CT-000025,Gift,,Gyamfi,F,29/04/2024,,0595229033,,Volta,Ho,Sokode,60
+CT-000296,Rahinatu,Memuna,Haruna,F,16/12/1988,,0507476337,GHA-049960217-2,Northern,Tolon,Kpendua,621
+CT-000298,Seidu,,Abubakar,M,01/01/2018,,0500795378,,Northern,Tolon,KPENDUA,625
+CT-000238,Afi,Vida,Gbedeemah,F,07/08/2009,,0262384167,,Greater Accra,Kpone-Katamanso,Kpone,492
+CT-000278,Kingsley,Kwame,Asanue,M,21/06/1997,,0204629914,GHA-851608259-2,Ashanti,Ejisu,Besease,583
+CT-000079,Mohammed,,Mahama,M,18/07/2014,,,,Northern,Tolon,Wantugu,184
+CT-000295,Fiifi,Daniel,Boateng,M,07/10/2016,,0572893352,,Greater Accra,Kpone-Katamanso,KAKASUNANKA,616
+CT-000395,Ramatu,,Yakubu,F,02/02/1986,,0501467059,,Northern,Tolon,TOLON,852
+CT-000422,Prince,Kodzo,Agbenyega,M,20/06/1966,,0243166070,,Greater Accra,Kpone-Katamanso,Zenu,900
+CT-000036,Agbenyega,Komla,Samuel,M,23/02/2016,,0550146048,,Volta,Ho,Hodzo,89
+CT-000017,Naa Adjeely,,Tetteh,F,27/07/1950,,0591117740,,Greater Accra,Kpone-Katamanso,Kpone,39
+CT-000366,Nii Ayi,,Quarshie,M,07/11/2013,,0245076259,GHA-157580668-0,Greater Accra,Kpone-Katamanso, Kpone ,797
+CT-000086,Akua,,Owusu,F,,11,0503372037,,Central,Cape Coast,Ekon,193
+CT-000177,Kossi,,Agbeko,M,22/01/2012,,0592930980,,Central,Cape Coast, Kakumdo ,363
+CT-000117,Afua,Joyce,Kusi,F,30/05/2014,,0207019191,,Ashanti,Ejisu,Onwe,242
+CT-000101,Efua,,Appiah,F,16/10/1953,,0505679902,GHA-149686801-6,Central,Cape Coast,Abura,215
+CT-000301,Mercy,Adwoa,Darko,F,27/12/2021,,0247221803,,Central,Cape Coast,Amamoma,632
+CT-000305,Emmanuel,Kwame,Asante,M,22/07/2023,,0592580863,,Central,Cape Coast,Ekon,640
+CT-000162,Naaa Kai,,Larteey,F,17/10/1984,,,,Greater Accra,Kpone-Katamanso,Appolonia,328
+CT-000003,Yaw,,Ofori,F,23/03/2000,,0274830794,,Greater Accra,Kpone-Katamanso,Appolonia,6
+CT-000028,Mercy,,Fiadzigbey,F,01/01/2012,,0573413086,GHA-537520296-7,Greater Accra,Kpone-Katamanso,Zenu,67
+CT-000133,Akosua,,Badu,F,22/10/1961,,0571712839,GHA-044816000-0,Ashanti,Ejisu,Ejisu,277
+CT-000394,Nii Armah,Francis,Lartey,M,31/08/2009,,0245252120,,Greater Accra,Kpone-Katamanso,Kakasunanka,850
+CT-000405,Kwame,,Ansah,M,07/04/1978,,0249814583,GHA-693985712-2,Central,Cape Coast,Abura,869
+CT-000349,Abubakar,,Alhassan,M,17/01/1996,,0555695519,,Northern,Tolon,Tolon,752
+CT-000398,Adzo,,Agbenyega,F,,40,0500061641,GHA-534444499-2,Volta,Ho,Klefe,855
+CT-000421,Isaac,,Fiadzigbey,M,01/01/2013,,0504227129,,Volta,Ho,Sokode,897
+CT-000251,Rahinatu,,Alhassan,F,15/11/1996,,0506370392,,Northern,Tolon,nyankpala,525
+CT-000273,Afi,Patience,Adzha,F,05/04/1985,,0554340520,,Volta,Ho,Sokode,571
+CT-000019,Salamatu,,Abubakar,F,14/08/2021,,0208910141,,Northern,Tolon,tolon,44
+CT-000396,Yakubu,Zenabu,Hawa,F,19/07/1984,,0501467059,,Northern,Tolon,Tolon,853
+CT-000013,Asante,Emmanuel,Kwabena,M,01/01/1971,,0571036081,,Ashanti,Ejisu,Kwamo,30
+CT-000069,Gifty,Yawa,Ametefe,F,19/12/2020,,0549202319,,Volta,Ho,Klefe,161
+CT-000219,Alhassan,,Sulemana,M,08/07/1958,,0502943038,,Northern,Tolon,Wantugu,454
+CT-000060,Mariam,,Iddrisu,F,15/08/2022,,,,Northern,Tolon, Nyankpala ,144
+CT-000132,Adjoa,,Darko,F,13/03/1995,,0276649534,,Central,Cape Coast,Amamoma,276
+CT-000329,Amina,,Mahama,F,05/03/1994,,0279131543,,Northern,Tolon,Wantugu,700
+CT-000175,Comfort,,Mensah,F,23/09/2020,,0275430970,,Central,Cape Coast,Ekon,359
+CT-000268,Kwadwo,,Asante,M,28/10/2019,,0593570359,,Central,Cape Coast,Abura,563
+CT-000455,Adzah,Afi,Vida,F,03/09/2004,,0575430804,,Greater Accra,Kpone-Katamanso,Appolonia,971
+CT-000018,Abubakar,Zenabu,Fatima,F,23/11/1986,,0208910141,,Northern,Tolon,TOLON,42
+CT-000434,Zenabu,Mercy,Issah,F,16/11/2014,,0558214141,,Northern,Tolon,Kpendua,921
+CT-000326,Mercy,Yaa,Agyeman,F,09/02/2023,,0245772780,,Ashanti,Ejisu, Kwamo ,685
+CT-000382,Afi,,Ametefe,F,13/01/2012,,0201406554,,Volta,Ho,Klefe,826
+CT-000050,Ieaac,Kwami,Tsikata,M,24/09/2011,,0264433208,,Greater Accra,Kpone-Katamanso,Kakasunanka,124
+CT-000472,Amina,Vida,Sluemana,F,16/12/2010,,0205419796,,Northern,Tolon,Tolon,1000
+CT-000456,Kwaku,,Adzah,M,01/01/2016,,0548688716,,Greater Accra,Kpone-Katamanso,Appolonia,973
+CT-000446,Linda,,Ametefe,F,26/06/2010,,0546395377,,Volta,Ho,Sokode,948
+CT-000011,Liinda,Adwoa,Kusi,F,22/12/2008,,0559997043,,Greater Accra,Kpone-Katamanso,Kakasunanka,27
+CT-000016,Darko,,Akosua,F,16/11/2014,,0574355235,,Central,Cape Coast,Amamoma,36
+CT-000458,Fuseini,,Mahhama,M,15/12/1981,,0200795757,,Northern,Tolon,Nyankpala,976
+CT-000176,Ama,,Agbeko,F,01/01/1983,,0572804065,,Central,Cape Coast,Kakumdo,361
+CT-000281,Quarshie,Naa Dedei,Patience,F,08/11/1983,,0544410573,,Greater Accra,Kpone-Katamanso,Zenu,588
+CT-000284,Yakubu,,Issah,M,23/12/2011,,0261913954,,Northern,Tolon,Kpendua,592
+CT-000377,Mercy,Akossiwa,Fiadzegbey,F,22/05/2016,,0261821012,,Greater Accra,Kpone-Katamanso,Kakasunanka,819
+CT-000325,Yawo,,Fiadzigbey,M,,,0262205563,,Volta,Ho,Klefe,681
+CT-000291,Ebenezer,Kwami,Kumah,M,22/10/1988,,0203254464,,Volta,Ho,Akrofu,606
+CT-000253,Seidu,Abdul,Alhassan,M,24/05/2016,,,,Northern,Tolon,nyankpala,527
+CT-000357,Naa Adjeley,,Aryee,F,,75,0247887692,,Greater Accra,Kpone-Katamanso,Zenu,768
+CT-000185,Elizabeth,Abla,Gbedemha,F,26/12/1978,,0506636062,,Volta,Ho, Sokode ,383
+CT-000105,Memuna,,Sulemana,F,30/01/1959,,0503717505,,Northern,Tolon,Kpendua,221
+CT-000400,Prinnce,Yawo,Agbenyega,M,13/07/2023,,0500061641,,Volta,Ho,Klefe,858
+CT-000037,Abubakar,,Abubakar,M,17/06/1989,,0573881928,,Northern,Tolon, Wantugu ,90
+CT-000173,Kwame,,Owusu,M,27/05/1978,,0248057209,GHA-280548306-1,Ashanti,Ejisu,Kwamo,354
+CT-000432,Yawa,,Dzokoto,F,03/06/2010,,0207823635,,Volta,Ho,Klefe,915
+CT-000331,Adjowa,,Badu,F,14/09/2026,,0269734535,,Central,Cape Coast,,706
+CT-000214,Alhassan,,Fuseini,M,01/07/2013,,0572269322,,Northern,Tolon,Kpendua,446
+CT-000166,Kwaku,,Dzokoto,M,25/06/1969,,0574608154,,Volta,Ho,Sokode,336
+CT-000131,Seiau,,Salifu,M,06/11/1970,,0557960841,GHA-395822723-7,Northern,Tolon,Nyankpala,272
+CT-000259,Yawa,,Agbenyega,F,06/11/1998,,0266989016,,Volta,Ho,Sokode,541
+CT-000371,Comfort,Ama,Gyamfi,F,25/05/2019,,0204947153,GHA-720243932-4,Greater Accra,Kpone-Katamanso,Kakasunanka,807
+CT-000261,Vida,,Amegashie,F,20/08/1986,,0579380107,,Greater Accra,Kpone-Katamanso,Kpone,548
+CT-000070,Abla,,Ametefe,F,,16,0549202319,,Volta,Ho,Klefe,162
+CT-000012,Emmanuel,,Kusi,M,,,0559997043,,Greater Accra,Kpone-Katamanso,,29
+CT-000442,Mercy,Adwoa,Ansah,F,10/12/1974,,,,Ashanti,Ejisu,Kwamo,938
+CT-000234,Yakubu,,Sulemana,M,01/01/2024,,0243674344,,Northern,Tolon,Tolon,486
+CT-000193,Akosua,Esther,Antwi,F,,,0559485445,,Central,Cape Coast,Kakumdo,402
+CT-000136,Naa Ayeley,,Ashong,F,,,0578803152,,Greater Accra,Kpone-Katamanso,Appolonia,282
+CT-000152,Ebenezar,Kwabena,Nkrumah,F,24/03/2020,,0597408097,,Ashanti,Ejisu,Ejisu,308
+CT-000392,Niii Armah,,Lartey,M,29/08/1958,,,GHA-133066111-3,Greater Accra,Kpone-Katamanso,Kakasunanka,848
+CT-000447,Elizabeth,Abena,Bonsu,F,24/09/1985,,,,Central,Cape Coast,Abura,951
+CT-000183,Afua,,Amoah,F,,25,0570783032,,Volta,Ho,Sokode,377
+CT-000120,Gift,Naa Dedei,Lamptey,F,20/03/1991,,0594841371,,Greater Accra,Kpone-Katamanso, Kakasunanka ,248
+CT-000351,Kwasi,,Acheampong,M,11/06/2017,,0270991555,,Ashanti,Ejisu,Kwamo,755
+CT-000205,Kwabena,Isaac,Antwi,M,28/05/2013,,0574587801,,Central,Cape Coast,Abura,429
+CT-000374,Mariama,,Sulemana,F,01/01/2017,,0591154797,GHA-516881908-3,Northern,Tolon,Tolon,814
+CT-000433,Boateng,Akosua,Esther,F,,,0207573668,,Central,Cape Coast,Kakumdo,917
+CT-000077,Mahama,,Ayishetu,F,,7,0500260056,,Northern,Tolon,Wantugu,182
+CT-000362,Ama,Elizabeth,Frimpong,F,01/09/2012,,0244197208,,Ashanti,Ejisu,Onwe,780
+CT-000057,Adwoa,,Asante,F,04/09/1967,,,,Greater Accra,Kpone-Katamanso,Zenu,137
+CT-000439,Nii Ayi,,Kotey,M,,1,0544882472,,Greater Accra,Kpone-Katamanso,Appolonia,931
+CT-000163,Memuna,,Seidu,F,22/02/1966,,0553214681,,Northern,Tolon,Nyankpala,331
+CT-000054,Abla,Vida,Gbedemah,F,01/07/2014,,0598957257,,Greater Accra,Kpone-Katamanso,Kpone,132
+CT-000436,Comfort,Afua,Ofori,F,13/03/2015,,0506402295,,Central,Cape Coast,Abura,927
+CT-000255,Kwaku,,Acheampong,M,11/08/2010,,0544705846,,Central,Cape Coast,Abura,532
+CT-000001,Mohammed,Abubakar,Mahama,M,23/03/1967,,0549245038,GHA-887825707-9,Northern,Tolon,Nyankpala,1
+CT-000067,Fatima,,Yakubu,F,17/01/1967,,0544915596,GHA-108997614-9,Northern,Tolon,nyankpala,157
+CT-000199,Bonsu,Kwabena,Richard,M,,64,0574881584,GHA-697994740-3,Central,Cape Coast,Abura,412
+CT-000108,Naa Dedei,Gifty,Quaye,F,06/05/2015,,0507381742,,Greater Accra,Kpone-Katamanso,,225
+CT-000231,Yaa,,Gyamfi,F,31/07/1975,,0243810021,GHA-660415609-1,Central,Cape Coast,Abura,478
+CT-000063,Akua,,Opoku,F,13/03/1974,,0556584940,,Ashanti,Ejisu,ONWE,150
+CT-000138,Vida,,Ashong,F,06/09/2009,,,,Greater Accra,Kpone-Katamanso,Appolonia,285
+CT-000290,Naa Ayeley,,Tetteh,F,11/03/2011,,,,Greater Accra,Kpone-Katamanso,Zenu,605
+CT-000297,Fuseini,,Abubakar,M,,8,0500795378,GHA-947243998-8,Northern,Tolon,Kpendua,624
+CT-000346,Linda,Naa Adjeley,Ashong,F,15/09/2009,,0265458390,,Greater Accra,Kpone-Katamanso,Kakasunanka,743
+CT-000045,Adwoa,Grace,Antwi,F,01/01/1971,,0206303867,,Central,Cape Coast,Amamoma,114
+CT-000328,Mercy,Abena,Kusi,F,28/07/1981,,0592775201,,Ashanti,Ejisu,Onwe,696
+CT-000102,Grace,Akua,Owusu,F,01/01/2016,,0505679902,,Central,Cape Coast,Abura,216
+CT-000443,Kwadwo,,Ansah,M,16/12/2013,,0208679594,,Ashanti,Ejisu,Kwamo,940
+CT-000299,Mahama,,Zakaria,M,26/03/2023,,0540930448,,Ashanti,Ejisu,Onwe,629
+CT-000309,Comfort,,Adzah,F,11/01/1986,,0268639633,GHA-348418652-7,Greater Accra,Kpone-Katamanso,Zenu,648
+CT-000391,Afua,,Boateng,F,26/02/2021,,,,Central,Cape Coast,Abura,847
+CT-000049,Kwami,,Tsikata,M,26/12/2009,,0543452829,,Greater Accra,Kpone-Katamanso,Kakasunanka,123
+CT-000014,Afua,,Asante,F,,,0571036081,GHA-297625709-7,Ashanti,Ejisu,Kwamo,31
+CT-000047,Abla,,Tsikata,F,18/08/2009,,,,Greater Accra,Kpone-Katamanso,Kakasunanka,120
+CT-000181,Memnua,,Salifu,F,11/07/2011,,0543671865,,Northern,Tolon,Kpendua,370
+CT-000319,Richard,,Ansah,M,,24,0590757228,,Ashanti,Ejisu,,671
+CT-000406,Mariama,Zenabu,Iddrisu,F,,4,0596484065,,Northern,Tolon,Kpendua,871
+CT-000340,Fatima,Salamatu,Iddrisu,F,07/07/2017,,0547461258,,Northern,Tolon,Nyankpala,720
+CT-000115,Ama,Esther,Yeboah,F,,63,0244472974,,Central,Cape Coast,Ekon,237
+CT-000420,Akossiwa,,Dzokoto,F,19/05/1963,,0590267744,,Volta,Ho,Sokode,896
+CT-000385,Patience,Abla,Kumah,F,02/09/2014,,0500752485,,Greater Accra,Kpone-Katamanso,,832
+CT-000024,Abena,Patience,Gyamfi,F,20/08/1974,,0595229033,GHA-386067715-2,Volta,Ho,Sokode,58
+CT-000408,Iddrisu,,Ramatu,F,03/04/2010,,0596484065,,Northern,Tolon,Kpendua,874
+CT-000068,Fuseini,,Yakubu,M,01/01/2022,,0278135594,,Northern,Tolon,Nyankpala,158
+CT-000409,Salamatu,,Abubakar,F,08/06/1953,,0276545043,,Northern,Tolon,Nyankpala,875
+CT-000412,Mohammed,Abubakar,Abubakar,M,,14,0268764304,,Northern,Tolon,Nyankpala,879
+CT-000438,Esther,Naa Adjeley,Kotey,F,09/05/2026,,0544882472,,Greater Accra,Kpone-Katamanso,Appolonia,930
+CT-000237,Patience,Yawa,Fiadzigbey,F,05/05/1994,,0265981865,,Greater Accra,Kpone-Katamanso,Kpone,491
+CT-000413,Joyce,Afua,Nkrmuah,F,19/09/1958,,0591917604,GHA-046045464-7,Central,Cape Coast,Ekon,882
+CT-000227,Mohammed,,Yakubu,M,07/02/2004,,0240629527,,Northern,Tolon,Nyankpala,474
+CT-000341,Samuel,Kwaku,Acheampong,M,21/09/1983,,,,Greater Accra,Kpone-Katamanso,Kakasunanka,729
+CT-000347,Kwaku,,Kpodo,M,23/05/1951,,0576962646,,Volta,Ho,Sokode,747
+CT-000289,Joece,Naa Kai,Teateh,F,07/10/2018,,0541685056,,Greater Accra,Kpone-Katamanso,Zenu,604
+CT-000389,Abena,Esther,Mensah,F,28/05/2019,,0597796711,,Central,Cape Coast,Ekon,841
+CT-000352,Ebenezer,Kofi,Acheampong,M,13/03/2009,,0270991555,,Ashanti,Ejisu,Kwamo,756
+CT-000414,Rahinatu,,Haruna,F,11/10/2020,,0577679467,,Northern,Tolon,Nyankpala,885
+CT-000008,Patience,Ama,Badu,F,24/07/1982,,0593354067,GHA-776452729-5,Ashanti,Ejisu,Besease,20
+CT-000390,Kwadwo,,Boateng,M,13/05/1956,,0576994519,,Central,Cape Coast,Abura,846
+CT-000419,Aku,,Fiadzigbey,F,09/11/1966,,0546696593,,Volta,Ho,Sokode,895
+CT-000192,Koodzo,Isaac,Kumah,M,25/10/2010,,0591877067,,Volta,Ho,Hodzo,399
+CT-000282,Rahinatu,,Issah,F,16/11/2004,,0266908022,,Northern,Tolon,Kpendua,589
+CT-000209,Prince,,Odoi,M,13/12/1963,,0551248813,,Greater Accra,Kpone-Katamanso,Zenu,436
+CT-000243,Richard,Kwami,Tsikata,M,23/02/1985,,0557281880,,Greater Accra,Kpone-Katamanso,Appolonia,502
+CT-000071,Emmanuel,Kodzo,Ametefe,M,15/01/2024,,0549202319,,Volta,Ho,Klefe,163
+CT-000041,Naa Okailey,,Kotey,F,17/08/2021,,,,Greater Accra,Kpone-Katamanso,Zenu,101
+CT-000416,Grace,Yaa,Osei,F,03/11/1988,,0544730878,,Ashanti,Ejisu,Besease,888
+CT-000339,Rahinatu,,Iddrisu,F,20/12/2011,,0547461258,,Northern,Tolon,Nyankpala,719
+CT-000042,Naaeokailey,Gifty,Kotey,F,25/09/2019,,0261447780,,Greater Accra,Kpone-Katamanso,Zenu,102
+CT-000358,Tetteh,,Elizabeth,F,19/06/1958,,0247887692,GHA-393717511-4,Greater Accra,Kpone-Katamanso,Zenu,769
+CT-000009,Kwasi,,Appiah,M,02/08/2027,,0593354067,,Ashanti,Ejisu,Besease,21
+CT-000407,Fusini,,Iddrisu,M,01/04/2025,,0596484065,,Northern,Tolon,KPENDUA,872
+CT-000356,Naa Ayeley,,Aryee,F,,59,,,Greater Accra,Kpone-Katamanso,Kakasunanka,765
+CT-000055,Lnida,Adzo,Gbedemah,F,,6,0598957257,,Greater Accra,Kpone-Katamanso,KPONE,135
+CT-000082,Linda,Ama,Owusu,F,01/11/1980,,0266370824,,Central,Cape Coast,Ekon,189
+CT-000094,Kingsley,,Boateng,M,21/11/2001,,0576847167,,Ashanti,Ejisu,Onwe,205
+CT-000081,Amma,,Acheampong,F,10/02/1968,,0547497096,,Central,Cape Coast,Abura,188
+CT-000084,Afua,,Owusu,F,25/07/2025,,0503372037,,Central,Cape Coast,Ekon,191
+CT-000182,Gifty,Adzo,Fiadzigbey,F,10/04/2023,,0592721496,,Volta,Ho,Akrofu,375
+CT-000093,Joseph,,Asante,M,11/08/2017,,,,Ashanti,Ejisu,,204
+CT-000365,Naa Aojeley,,Aryee,F,08/06/1969,,0245076259,GHA-268174366-2,Greater Accra,Kpone-Katamanso,Kpone,795
+CT-000337,Tsiata,,Komla,M,22/11/2011,,0243893307,,Central,Cape Coast,Amamoma,716
+CT-000154,Elizabeth,Yaa,Owusu,F,08/09/1955,,0596045910,,Central,Cape Coast,Amamoma,310
+CT-000190,Yaaba,,Ofori,F,09/05/1996,,0246230198,,Ashanti,Ejisu,Onwe,395
+CT-000022,Kusi,Afua,Grace,F,28/06/2024,,0548438453,,Ashanti,Ejisu,Kwamo,54
+CT-000053,Kodzo,,Gbedemah,M,01/01/2000,,0598957257,,Greater Accra,Kpone-Katamanso,Kpone,131
+CT-000104,Kumah,,Akossiwa,F,01/01/2023,,0204587446,,Greater Accra,Kpone-Katamanso,Kpone,218
+CT-000448,Ama,,Yeboah,F,20/08/1965,,0503974308,,Central,Cape Coast,,956
+CT-000097,Afua,,Boateng,F,25/11/2016,,0576847167,,Ashanti,Ejisu,Onwe,208
+CT-000265,Naa Dedei,,Lamptey,F,01/07/2001,,,GHA-506043554-9,Greater Accra,Kpone-Katamanso,Appolonia,559
+CT-000388,Isaac,Kwaku,Mensah,M,,55,0597796711,GHA-640172750-0,Central,Cape Coast,Ekon,838
+CT-000112,Jojo,,Ofori,M,01/01/2025,,,,Ashanti,Ejisu, Ejisu ,231
+CT-000168,Vida,Ama,Dzokoto,F,21/12/2024,,0508099896,,Volta,Ho, Sokode ,340
+CT-000294,Isaac,Kodzo,Kumah,M,01/01/2009,,0597284905,,Volta,Ho,Akrofu,611
+CT-000085,Emmanuel,Kwadwo,Owusu,M,16/02/2009,,0503372037,,Central,Cape Coast,Ekon,192
+CT-000367,Hawa,,Alhassan,F,18/04/1951,,,,Northern,Tolon,Tolon,798
+CT-000242,Ama,Patience,Tsikata,F,09/08/1980,,0272688113,,Greater Accra,Kpone-Katamanso,Appolonia,501
+CT-000203,Ekua,Gifty,Antwi,F,21/12/2016,,0574587801,,Central,Cape Coast,Abura,427
+CT-000151,Nkrumah,,Akosua,F,,,0574593132,,Ashanti,Ejisu,Ejisu,307
+CT-000277,Vdia,Akosua,Darko,F,23/08/2015,,0543645193,,Ashanti,Ejisu,Onwe,582
+CT-000075,Mercy,Yaa,Ansah,F,20/01/2022,,0246138341,,Ashanti,Ejisu,Kwamo,176
+CT-000302,Aku,,Ahiable,F,,3,0597370986,,Central,Cape Coast,EKON,635
+CT-000345,Mercy,Yaa,Antwi,F,27/03/2014,,0594157262,,Central,Cape Coast, Ekon ,739
+CT-000170,Gifty,,Badu,F,01/01/1998,,0273420206,GHA-835883309-3,Central,Cape Coast,Amamoma,343
+CT-000223,Kodzo,,Ahiable,M,06/03/2023,,0264951693,,Greater Accra,Kpone-Katamanso,Kakasunanka,463
+CT-000355,Naa Kai,,Aryee,F,05/08/1968,,0574608422,,Greater Accra,Kpone-Katamanso,Kakasunanka,764
+CT-000397,Abdul,,Yakubu,M,08/03/2019,,0501467059,,Northern,Tolon,Tolon,854
+CT-000425,Akosua,Grace,Acheampong,F,13/12/1981,,0558826793,GHA-193961090-6,Central,Cape Coast, Kakumdo ,904
+CT-000187,Issah,,Yakubu,M,08/09/2017,,0204083170,,Northern,Tolon,Wantugu,389
+CT-000380,Kwasi,,Frimpong,M,27/12/1992,,0548082253,,Central,Cape Coast,Amamoma,822
+CT-000189,Kofi,,Ofori,M,09/08/1991,,0508903545,,Ashanti,Ejisu,Onwe,394
+CT-000457,Naa Dedei,,Quarshie,F,01/01/1994,,0598619743,GHA-392199953-4,Greater Accra,Kpone-Katamanso,,974
+CT-000220,Kofi,,Boateng,M,11/03/1983,,0543327592,,Ashanti,Ejisu,Ejisu,458
+CT-000137,Grace,Naa Adjeley,Ashong,F,10/04/2023,,0578803152,,Greater Accra,Kpone-Katamanso,Appolonia,283
+CT-000257,Naa Adjeley,,Aryee,F,09/11/1992,,0240974647,,Greater Accra,Kpone-Katamanso,Zenu,536
+CT-000090,Akua,,Asante,F,21/08/2019,,0203382652,,Ashanti,Ejisu,Kwamo,201
+CT-000007,Patience,Akosua,Adjei,F,01/04/2015,,0241179699,,Central,Cape Coast,Ekon,19
+CT-000221,Aku,Vida,Dzokoto,F,25/12/1996,,0264951693,GHA-901883254-7,Greater Accra,Kpone-Katamanso,Kakasunanka,461
+CT-000146,Ama,,Fiadzigbey,F,20/09/1969,,0202212321,,Volta,Ho,Akrofu,302
+CT-000052,Mohammed,,Salifu,M,30/11/2020,,0268778588,,Northern,Tolon,Tolon,130
+CT-000353,Fiadzigbey,,Kwami,M,27/12/2003,,,GHA-951786215-1,Volta,Ho,KLEFE,758
+CT-000157,Naa Kai,,Aryee,F,16/02/2024,,0559152321,,Greater Accra,Kpone-Katamanso,Kakasunanka,317
+CT-000283,Salamatu,,Issah,F,,,0261913954,,Northern,Tolon,Kpendua,591
+CT-000107,Joseph,,Quaye,M,25/12/1970,,0594643052,,Greater Accra,Kpone-Katamanso,Kpone,223
+CT-000038,Aku,,Tsikata,F,09/12/1992,,0266237924,GHA-800300113-9,Greater Accra,Kpone-Katamanso,KAKASUNANKA,95
+CT-000272,Kossi,Emmanuel,Adzah,M,27/05/1979,,0598917592,,Volta,Ho,Sokode,570
+CT-000126,Prince,Komla,Tsikata,M,22/01/2019,,0552290982,,Volta,Ho,Sokode,261
+CT-000217,Hawa,Rahinatu,Mahama,F,15/05/2013,,0273562378,,Northern,Tolon,Tolon,450
+CT-000226,Yakubu,Ibrahim,Alhassan,M,30/06/2019,,0541175307,,Northern,Tolon,Kpendua,469
+CT-000403,Aaina,,Seidu,F,,11,0574356508,,Northern,Tolon,Tolon,865
+CT-000100,Abena,,Owusu,F,,,0505679902,,Central,Cape Coast,Abura,214
+CT-000165,Ibrahim,,Sulemana,M,01/10/2024,,0553214681,,Northern,Tolon,nyankpala,335
+CT-000239,Memuna,,Iddrisu,F,19/05/1975,,0277936763,GHA-912142497-7,Northern,Tolon,Nyankpala,494
+CT-000134,Naa Adjeley,,Ashong,F,04/02/1958,,0578803152,GHA-207391058-7,Greater Accra,Kpone-Katamanso,Appolonia,280
+CT-000263,Zakaria,Daniel,Yakubu,M,01/01/2017,,0593922594,,Northern,Tolon,Kpendua,556
+CT-000202,Pat,Adwoa,Antwi,F,10/10/1983,,0574587801,GHA-010528419-3,Central,Cape Coast,Abura,425
+CT-000135,Naa Adjeley,Comfort,Ashong,F,01/01/1957,,0578803152,,Greater Accra,Kpone-Katamanso,Appolonia,281
+CT-000087,Owuus,,Akosua,F,29/01/2012,,0503372037,,Central,Cape Coast, Ekon ,194
+CT-000387,Prince,Kofi,Mensah,M,12/07/2025,,0268200891,,Central,Cape Coast,Amamoma,835
+CT-000320,Yaa,,Ofori,F,19/05/2004,,0590757228,,Ashanti,Ejisu,KWAMO,672
+CT-000103,Daniel,Kwami,Kumah,M,02/05/1953,,0205830981,,Greater Accra,Kpone-Katamanso,Kpone,217
+CT-000300,Amina,,Mahama,F,,,,,Ashanti,Ejisu,onwe,630
+CT-000224,Salamatu,,Alhassan,F,,49,0275279392,,Northern,Tolon,Kpendua,466
+CT-000128,Hawa,,Haruna,F,22/06/2007,,0204217994,,Northern,Tolon,Tolon,266
+CT-000083,Comfort,Yaa,Boonsu,F,04/08/1988,,0503372037,GHA-912352443-2,Central,Cape Coast,Ekon,190
+CT-000287,Ebenezer,Kwasi,Yeboah,M,16/09/2012,,0540568058,,Ashanti,Ejisu,Ejisu,601
+CT-000040,Abdul,,Yakubu,M,10/09/2021,,0596555380,,Northern,Tolon,,98
+CT-000316,Ayisha,,Issah,F,02/06/2018,,0595472476,,Ashanti,Ejisu,Kwamo,663
+CT-000469,Zenabu,,Sulemana,F,28/11/1962,,0556334456,,Northern,Tolon,Tolon,997
+CT-000450,Issah,,Sulemana,M,22/08/2011,,0279801125,,Northern,Tolon,Tolon,962
+CT-000467,Akua,,Badu,F,,,0241784585,,Greater Accra,Kpone-Katamanso,zenu,990
+CT-000035,Amah,,Acheampong,F,01/11/1997,,0556969002,,Greater Accra,Kpone-Katamanso,Appolonia,79
+CT-000386,Adwoa,Linda,Mensah,F,21/10/2002,,,GHA-740708129-7,Central,Cape Coast,Amamoma,833
+CT-000452,Yaa,,Antwi,F,14/03/2018,,0594016960,,Ashanti,Ejisu,Ejisu,965
+CT-000159,Memuna,,Saliifu,F,15/02/2022,,0266425264,GHA-801233087-7,Northern,Tolon,Kpendua,320
+CT-000064,Opoku,Kwaku,Isaac,M,26/01/1972,,0242843083,GHA-080729232-6,Ashanti,Ejisu,Onwe,151
+CT-000044,Osei,,Adwoa,F,13/01/2020,,0241113682,,Greater Accra,Kpone-Katamanso,ZENU,109
+CT-000113,Mohammed,,Salifu,M,03/06/1992,,0245146250,,Northern,Tolon,Kpendua,234
+CT-000375,Zenabu,Memuna,Mahama,F,05/06/1957,,0553199195,,Northern,Tolon,Kpendua,815
+CT-000139,Mercy,Akosua,Acheampong,F,05/01/2020,,0595222025,,Central,Cape Coast,Abura,287
+CT-000286,Josef,Kwadwo,Firmpong,M,20/04/2020,,0277447935,,Greater Accra,Kpone-Katamanso,Kpone,598
+CT-000245,Afi,,Tsikata,F,02/09/2023,,0272688113,,Greater Accra,Kpone-Katamanso,Appolonia,506
+CT-000468,Salamatu,,Yakubu,F,06/10/2018,,0202637683,,Northern,Tolon,Tolon,994
+CT-000437,Daniel,Nii Ayi,Kotey,M,,,0544882472,GHA-342763352-8,Greater Accra,Kpone-Katamanso,Appolonia,928
+CT-000123,Esther,Afua,Nkrumah,F,10/04/2026,,0574273309,,Ashanti,Ejisu,Besease,255
+CT-000121,Isaac,,Lamptey,M,02/05/2023,,0542970359,,Greater Accra,Kpone-Katamanso,KAKASUNANKA,250
+CT-000280,Vida,Yawa,Kpodo,F,18/03/1993,,0597454225,,Volta,Ho,HODZO,586
+CT-000158,Salamatu,Esther,Salifu,F,08/11/2013,,0266425264,,Northern,Tolon,Kpendua,319
+CT-000119,Kwaku,Francis,Bonsu,M,02/05/2018,,0245728095,,Ashanti,Ejisu,Kwamo,246
+CT-000460,Salamatu,,Salifu,F,24/04/2024,,0200795757,,Northern,Tolon,Nyankpala,978
+CT-000191,Efua,,Ofoai,F,23/12/2016,,0508903545,,Ashanti,Ejisu,onwe,396
+CT-000444,Kingsley,Yawo,Ametefe,M,06/02/1977,,0546395377,,Volta,Ho,Sokode,944
+CT-000373,Fiifi,,Badu,M,,13,0204947153,,Greater Accra,Kpone-Katamanso,Kakasunanka,810
+CT-000338,Kwaku,Prince,Tsikata,M,25/12/2024,,0243893307,GHA-611983969-6,Central,Cape Coast,Amamoma,717
+CT-000256,Yaaba,,Mensah,F,21/03/1956,,0240913496,,Volta,Ho,Hodzo,533
+CT-000426,Grace,Afua,Acheampong,F,01/01/1978,,0593932867,,Central,Cape Coast,Kakumdo,905
+CT-000167,Patience,Abla,Dzokoto,F,21/06/2022,,0508099896,,Volta,Ho,Sokode,338
+CT-000266,Kwasi,,Asante,M,18/06/1978,,0596328484,,Central,Cape Coast, Abura ,561
+CT-000142,Esther,Afi,Kumah,F,26/03/1999,,0209168494,,Volta,Ho,Hodzo,294
+CT-000010,Kwaku,,Kusi,M,,,0559997043,,Greater Accra,Kpone-Katamanso,,24
+CT-000350,Kwaku,,Acheamping,M,27/02/1991,,0270991555,,Ashanti,Ejisu,Kwamo,753
+CT-000315,Iddrisu,,Ramatu,F,13/01/2004,,0595472476,,Ashanti,Ejisu,Kwamo,662
+CT-000440,Naa Adjeley,,Kotey,F,26/03/2016,,0263087469,,Greater Accra,Kpone-Katamanso,Appolonia,933
+CT-000399,Afi,,Agbenyega,F,13/05/1982,,,GHA-968404695-5,Volta,Ho,Klefe,856
+CT-000370,Gifty,,Dzokoto,F,30/04/1988,,0208119923,GHA-406850297-1,Greater Accra,Kpone-Katamanso,Kakasunanka,801
+CT-000288,Ama,,Yeboah,F,27/01/2023,,,,Ashanti,Ejisu,EJISU,602
+CT-000004,Afi,,Kpodo,F,16/05/1986,,0270989091,,Volta,Ho, Akrofu ,10
+CT-000313,Naa Okailey,,Lamptey,F,03/02/2017,,0505058604,,Greater Accra,Kpone-Katamanso,Kpone,660
+CT-000066,Adzo,,Kpodo,F,28/05/2012,,0595091807,,Volta,Ho,Akrofu,154
+CT-000186,Akossiwa,,Gbedemah,F,08/01/2012,,0201055411,GHA-887604579-9,Volta,Ho,Sokode,384
+CT-000201,Nii Ayi,,Ashong,M,22/11/1955,,0572044431,,Greater Accra,Kpone-Katamanso,Appolonia,418
+CT-000129,Fatima,Amina,Alhassan,F,16/07/2026,,,,Northern,Tolon,Tolon,267
+CT-000311,Adwoa,,Agyeman,F,01/01/2017,,0546381245,,Greater Accra,Kpone-Katamanso,Kakasunanka,657
+CT-000111,Ama,,Ofori,F,02/03/1991,,,,Ashanti,Ejisu,Ejisu,228
+CT-000210,Odoi,,Naa Adjeley,F,11/01/1969,,0272337044,,Greater Accra,Kpone-Katamanso,Zenu,437
+CT-000369,Kodzo,,Kpodo,M,02/03/1981,,0549760633,,Greater Accra,Kpone-Katamanso,KAKASUNANKA,800
+CT-000307,Komla,Daniel,Kpodo,M,27/09/1994,,0506743905,,Volta,Ho,klefe,642
+CT-000470,Fuseini,,Sulemana,M,18/05/1960,,0508783917,,Northern,Tolon,Tolon,998
+CT-000020,Kofi,Francis,Nkrumah,M,,8,0200758959,,Central,Cape Coast,Kakumdo,48
+CT-000267,Ama,,Asante,F,20/06/2026,,0593570359,,Central,Cape Coast,Abura,562
+CT-000429,Esther,Naa Adjeley,Tetteh,F,14/12/2008,,0271949313,,Greater Accra,Kpone-Katamanso,Zenu,911
+CT-000122,Akua,,Nkrumah,F,14/01/2015,,0574273309,,Ashanti,Ejisu,Besease,254
+CT-000361,Amma,,Frimpong,F,,31,,,Ashanti,Ejisu,,777
+CT-000402,Yaw,,Kusi,M,28/11/1974,,0555767275,,Ashanti,Ejisu,ONWE,863
+CT-000410,Rahinatu,,Fuseini,F,20/11/2022,,0268764304,,Northern,Tolon,Nyankpala,876
+CT-000021,Akosua,,Kusi,F,01/01/1999,,0268918799,,Ashanti,Ejisu,Kwamo,53
+CT-000262,Zakaria,,Yakubu,M,21/03/2015,,0593922594,GHA-140810459-5,Northern,Tolon,Kpendua,554
+CT-000343,Agbenyega,Daniel,Kwami,M,03/11/1951,,0552147630,GHA-466937362-5,Greater Accra,Kpone-Katamanso,Kpone,734
+CT-000184,Isaac,Kwaku,Nkrumah,M,27/05/1959,,0207964714,,Volta,Ho,Hodzo,381
+CT-000271,Kwaku,,Danso,M,03/06/2020,,0551754955,,Central,Cape Coast,amamoma,569
+CT-000078,Ramatu,Elizabeth,Mahama,F,15/08/2014,,0500260056,,Northern,Tolon,Wantugu,183
+CT-000292,Pat,,Kumah,F,01/11/2022,,0597284905,,Volta,Ho,Akrofu,608
+CT-000252,Memuna,,Alhassan,F,08/12/1999,,0506370392,,Northern,Tolon,Nyankpala,526
+CT-000461,Ama,,Ofori,F,07/09/1985,,0279976935,,Central,Cape Coast,kakumdo,979
+CT-000179,Gifty,Adzo,Agbeko,F,14/09/2026,,,,Central,Cape Coast,Kakumdo,365
+CT-000270,Danso,Akosua,Comfort,F,02/07/2017,,0551754955,,Central,Cape Coast,Amamoma,567
+CT-000334,Isah,,Salifu,M,03/07/1969,,0265974269,,Northern,Tolon,Tolon,710
+CT-000056,Kwadwo,Emmanuel,Asante,M,27/04/1970,,0507867535,,Greater Accra,Kpone-Katamanso,Zenu,136
+CT-000418,Osei,Abena,Esther,F,12/09/2017,,0553182364,,Ashanti,Ejisu,Besease,891
+CT-000164,Ayishetu,,Sulemana,F,01/04/2024,,0553214681,,Northern,Tolon,NYANKPALA,334
+CT-000153,Akosua,Patience,Nkrumah,F,03/07/2016,,0597408097,,Ashanti,Ejisu,Ejisu,309
+CT-000171,Fuseini,,Abubakar,M,13/08/2016,,0509206173,,Northern,Tolon,Nyankpala,351
+CT-000423,Yawo,,Agbeko,M,24/03/2022,,0243166070,,Greater Accra,Kpone-Katamanso,ZENU,901
+CT-000335,Alhassan,Yakubu,Salifu,M,14/05/2022,,0265974269,,Northern,Tolon,Tolon,713
+CT-000080,Yaa,Linda,Dauko,F,17/03/1988,,0206087206,,Greater Accra,Kpone-Katamanso,Appolonia,185

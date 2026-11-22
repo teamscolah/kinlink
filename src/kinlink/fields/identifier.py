@@ -56,10 +56,11 @@ class Identifier:
     def comparison(self) -> Comparison:
         return build_comparison(
             self.name,
+            "identifier",
             self._value,
             [
-                (cll.ExactMatchLevel(self._value), "same"),
-                (cll.LevenshteinLevel(self._value, 1), "one character apart"),
+                (cll.ExactMatchLevel(self._value), "same", "same"),
+                (cll.LevenshteinLevel(self._value, 1), "one character apart", "one_char_apart"),
             ],
         )
 

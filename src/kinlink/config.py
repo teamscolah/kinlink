@@ -43,6 +43,8 @@ class Project:
     fields: tuple[FieldSpec, ...]
     thresholds: Thresholds
     data_dir: Path
+    memory_limit: str | None = None
+    threads: int | None = None
 
     @property
     def columns(self) -> list[str]:
@@ -65,9 +67,11 @@ def parse_project(raw: dict[str, Any], base_dir: Path) -> Project:
     return Project(
         name=str(name),
         source=_parse_source(_required(raw, "source", "the project"), base_dir),
-        fields=_parse_fields(_required(raw, "fields", "the project")),
+        fields=parse_fields(_required(raw, "fields", "the project")),
         thresholds=_parse_thresholds(raw.get("decide", {})),
         data_dir=_resolve(base_dir, raw.get("data_dir", ".kinlink")),
+        memory_limit=None if raw.get("memory_limit") is None else str(raw["memory_limit"]),
+        threads=None if raw.get("threads") is None else int(raw["threads"]),
     )
 
 
@@ -84,7 +88,7 @@ def _parse_source(raw: Any, base_dir: Path) -> SourceSpec:
     )
 
 
-def _parse_fields(raw: Any) -> tuple[FieldSpec, ...]:
+def parse_fields(raw: Any) -> tuple[FieldSpec, ...]:
     if not isinstance(raw, list) or not raw:
         raise ConfigError("fields must be a non-empty list")
     specs = []

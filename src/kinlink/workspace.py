@@ -1,13 +1,14 @@
 from __future__ import annotations
 
+import tempfile
 from dataclasses import dataclass
 from pathlib import Path
 
 import pandas as pd
 
+from kinlink.batched import clusters, limits_for, link_in_parts, parse_memory
 from kinlink.config import Project, load_project
 from kinlink.fields import FieldType, build_fields
-from kinlink.linking import link
 from kinlink.sources import Source, UploadStore, build_source
 from kinlink.store import Store
 
@@ -46,19 +47,42 @@ class Workspace:
         try:
             data = self.source.read(self.source_columns)
             records, problems = _with_usable_ids(data.records, self.id_column)
-            result = link(self.fields, records, self.id_column, self.project.thresholds)
+            pairs, link_problems = self._link(records)
             self.store.save_results(
                 records,
                 self.id_column,
-                result.pairs,
-                result.clusters,
+                pairs,
+                clusters(records[self.id_column].astype(str).tolist(), pairs),
                 [f.name for f in self.fields],
             )
-            self.store.finish_run(run_id, len(records), len(result.pairs), data.problems + problems)
+            self.store.finish_run(
+                run_id, len(records), len(pairs), data.problems + problems + link_problems
+            )
         except Exception as error:
             self.store.fail_run(run_id, str(error))
             raise
         return run_id
+
+    def _link(self, records: pd.DataFrame) -> tuple[pd.DataFrame, list[str]]:
+        with tempfile.TemporaryDirectory(prefix="kinlink-") as work:
+            config = {"temp_directory": str(Path(work) / "spill")}
+            if self.project.memory_limit:
+                config["memory_limit"] = self.project.memory_limit
+            if self.project.threads:
+                config["threads"] = str(self.project.threads)
+            pairs_per_part, records_per_part = limits_for(parse_memory(self.project.memory_limit))
+            result = link_in_parts(
+                self.fields,
+                records,
+                self.id_column,
+                self.project.thresholds,
+                work_dir=Path(work),
+                duckdb_config=config,
+                pairs_per_part=pairs_per_part,
+                records_per_part=records_per_part,
+            )
+            pairs = pd.concat(list(result.pairs()), ignore_index=True)
+        return pairs, result.problems
 
 
 def _with_usable_ids(records: pd.DataFrame, id_column: str) -> tuple[pd.DataFrame, list[str]]:

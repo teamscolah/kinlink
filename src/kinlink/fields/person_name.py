@@ -99,13 +99,18 @@ class PersonName:
         )
         return build_comparison(
             self.name,
+            "person_name",
             self._tokens,
             [
-                (cll.ExactMatchLevel(self._tokens, term_frequency_adjustments=True), "same name"),
-                (cll.ExactMatchLevel(self._phonetic), "sounds the same"),
-                (cll.CustomLevel(contains), "one name contains the other"),
-                (cll.JaroWinklerLevel(self._tokens, 0.92), "very similar"),
-                (cll.JaroWinklerLevel(self._tokens, 0.80), "similar"),
+                (
+                    cll.ExactMatchLevel(self._tokens, term_frequency_adjustments=True),
+                    "same name",
+                    "same_name",
+                ),
+                (cll.ExactMatchLevel(self._phonetic), "sounds the same", "sounds_same"),
+                (cll.CustomLevel(contains), "one name contains the other", "contains"),
+                (cll.JaroWinklerLevel(self._tokens, 0.92), "very similar", "very_similar"),
+                (cll.JaroWinklerLevel(self._tokens, 0.80), "similar", "similar"),
             ],
         )
 

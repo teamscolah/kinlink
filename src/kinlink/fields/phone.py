@@ -69,10 +69,15 @@ class Phone:
     def comparison(self) -> Comparison:
         return build_comparison(
             self.name,
+            "phone",
             self._number,
             [
-                (cll.ExactMatchLevel(self._number, term_frequency_adjustments=True), "same number"),
-                (cll.ExactMatchLevel(self._last7), "same last 7 digits"),
+                (
+                    cll.ExactMatchLevel(self._number, term_frequency_adjustments=True),
+                    "same number",
+                    "same_number",
+                ),
+                (cll.ExactMatchLevel(self._last7), "same last 7 digits", "same_last7"),
             ],
         )
 
