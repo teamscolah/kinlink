@@ -178,4 +178,6 @@ python -m venv .venv && .venv/bin/pip install -e ".[dev]"
 .venv/bin/pytest                         # also MySQL and MongoDB tests (needs Docker)
 ```
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Kinlink is built by [Scolah Engineering](https://teamscolah.github.io) and released under the [Apache License 2.0](LICENSE).
+See [CONTRIBUTING.md](CONTRIBUTING.md), our [code of conduct](CODE_OF_CONDUCT.md) and [security policy](SECURITY.md).
+
+Kinlink is owned by Scolah Inc and built by [Scolah Engineering](https://teamscolah.github.io). It is released under the [Apache License 2.0](LICENSE); see [NOTICE](NOTICE).
