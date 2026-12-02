@@ -22,6 +22,7 @@ from collections.abc import AsyncIterator
 from pathlib import Path
 from typing import Any
 
+import anyio
 import uvicorn
 from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse, StreamingResponse
@@ -30,6 +31,16 @@ ID = "id"
 RECORDS = "records.csv"
 SOURCE = "source"
 STOP_GRACE_SECONDS = 10
+
+
+class _ClosingStreamingResponse(StreamingResponse):
+    # A client that disconnects mid-stream leaves the run's generator suspended, so its cleanup,
+    # which frees the runner, would only happen at garbage collection.
+    async def __call__(self, scope, receive, send) -> None:
+        try:
+            await super().__call__(scope, receive, send)
+        finally:
+            await self.body_iterator.aclose()
 
 
 def create_runner_app() -> FastAPI:
@@ -61,7 +72,7 @@ def create_runner_app() -> FastAPI:
             if isinstance(error, (ValueError, OSError)):
                 return JSONResponse({"message": f"bad record line: {error}"}, status_code=400)
             raise
-        return StreamingResponse(
+        return _ClosingStreamingResponse(
             _run(app, options, work), media_type="application/x-ndjson; charset=utf-8"
         )
 
@@ -136,8 +147,11 @@ async def _run(app: FastAPI, options: dict[str, Any], work: Path):
         if code != 0 and not ended_with_event:
             yield json.dumps({"type": "event", "event": "error", **_exit_error(code)}) + "\n"
     finally:
-        if process is not None and process.returncode is None:
-            await _stop(process)
+        # A disconnect arrives as a cancellation, which would cancel these awaits too and leave
+        # the runner answering 429 for good.
+        with anyio.CancelScope(shield=True):
+            if process is not None and process.returncode is None:
+                await _stop(process)
         shutil.rmtree(work, ignore_errors=True)
         app.state.running = False
 

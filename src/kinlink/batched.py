@@ -110,7 +110,7 @@ def link_in_parts(
     total = _scalar(con, "SELECT count(*) FROM records")
     plans, problems = tighten(
         plans,
-        lambda plan: _candidate_pairs(con, plan),
+        lambda plan: _candidate_pairs(con, plan, "records"),
         budget=max(RULE_BUDGET_FLOOR, PAIRS_PER_RECORD * total),
     )
     if not plans:
@@ -134,7 +134,13 @@ def link_in_parts(
         training_table = "sample"
     trainer = Linker(db.register(training_table), settings, log_level=logging.ERROR)
     notify("learning")
-    train(trainer, plans, set(comparisons), seed)
+    problems += train(
+        trainer,
+        plans,
+        set(comparisons),
+        seed,
+        lambda plan: _candidate_pairs(con, plan, training_table),
+    )
     model = trainer.misc.save_model_to_json()
     weights = strongest_level_weights(model)
     notify("learned", weights=weights)
@@ -143,7 +149,7 @@ def link_in_parts(
     for column in _term_frequency_columns(model):
         linker.table_management.compute_tf_table(column)
 
-    pair_total = sum(_candidate_pairs(con, plan) for plan in plans)
+    pair_total = sum(_candidate_pairs(con, plan, "records") for plan in plans)
     parts = _part_count(total, pair_total, pairs_per_part, records_per_part)
     size = math.ceil(total / parts)
     new = _split(con, "new", "NOT", size, columns)
@@ -268,7 +274,7 @@ def _split(
     return names
 
 
-def _candidate_pairs(con: duckdb.DuckDBPyConnection, plan: BlockingPlan) -> int:
+def _candidate_pairs(con: duckdb.DuckDBPyConnection, plan: BlockingPlan, table: str) -> int:
     # Counts pairs per shared value, so a pair sharing two name sounds counts twice: an upper bound.
     keys = [f"k{i}" for i in range(len(plan.keys))]
     select = ", ".join(
@@ -281,7 +287,7 @@ def _candidate_pairs(con: duckdb.DuckDBPyConnection, plan: BlockingPlan) -> int:
     return _scalar(
         con,
         f"SELECT coalesce(sum(n * (n - 1) / 2), 0) FROM (SELECT count(*) AS n FROM "
-        f"(SELECT {select} FROM records) WHERE {present} GROUP BY {', '.join(keys)})",
+        f"(SELECT {select} FROM {table}) WHERE {present} GROUP BY {', '.join(keys)})",
     )
 
 

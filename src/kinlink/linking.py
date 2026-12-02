@@ -129,7 +129,23 @@ def strongest_level_weights(model: dict) -> dict[str, float]:
     return weights
 
 
-def train(linker: Linker, plans: list[BlockingPlan], field_names: set[str], seed: int) -> None:
+# Below this many pairs a rule teaches expectation maximisation nothing, and with none at all Splink
+# refuses to run: a register where nobody shares an ID number, or one just after its duplicates
+# were merged.
+MIN_TRAINING_PAIRS = 10
+STANDARD_WEIGHTS_PROBLEM = (
+    "too few records agreed on any field to learn from, so standard weights were used"
+)
+
+
+def train(
+    linker: Linker,
+    plans: list[BlockingPlan],
+    field_names: set[str],
+    seed: int,
+    count: Callable[[BlockingPlan], int],
+) -> list[str]:
+    plans = [plan for plan in plans if count(plan) >= MIN_TRAINING_PAIRS]
     deterministic = _deterministic_rules(plans)
     if deterministic:
         # These rules miss any match with a typo in a key: on the synthetic benchmark they find 47%.
@@ -145,6 +161,7 @@ def train(linker: Linker, plans: list[BlockingPlan], field_names: set[str], seed
         linker.training.estimate_parameters_using_expectation_maximisation(plan.training_rule())
         untrained &= plan.field_names
         remaining.remove(plan)
+    return [] if plans else [STANDARD_WEIGHTS_PROBLEM]
 
 
 def _deterministic_rules(plans: list[BlockingPlan]) -> list[BlockingRuleCreator]:
