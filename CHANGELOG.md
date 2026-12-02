@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.0.2
 
 - A register where no two records agree on an ID number or any other blocking rule, such as one just after its duplicates were merged, no longer fails to learn: rules with too few pairs are skipped, and with none left the run uses standard weights and says so in its problems.
 - `kinlink-runner` frees itself when a client disconnects while a run is streaming. Before, every later run got 429 until the runner was restarted.

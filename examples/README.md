@@ -12,14 +12,14 @@ With Docker, from this folder:
 
 ```bash
 cd three-programmes
-docker run --rm --user "$(id -u):$(id -g)" -v "$PWD:/work" ghcr.io/teamscolah/kinlink:0.0.1 link kinlink.yaml
-docker run --rm --user "$(id -u):$(id -g)" -v "$PWD:/work" ghcr.io/teamscolah/kinlink:0.0.1 evaluate kinlink.yaml --truth-column true_person_id
-docker run --rm --user "$(id -u):$(id -g)" -v "$PWD:/work" -p 127.0.0.1:8000:8000 ghcr.io/teamscolah/kinlink:0.0.1 serve kinlink.yaml --host 0.0.0.0
+docker run --rm --user "$(id -u):$(id -g)" -v "$PWD:/work" ghcr.io/teamscolah/kinlink:0.0.2 link kinlink.yaml
+docker run --rm --user "$(id -u):$(id -g)" -v "$PWD:/work" ghcr.io/teamscolah/kinlink:0.0.2 evaluate kinlink.yaml --truth-column true_person_id
+docker run --rm --user "$(id -u):$(id -g)" -v "$PWD:/work" -p 127.0.0.1:8000:8000 ghcr.io/teamscolah/kinlink:0.0.2 serve kinlink.yaml --host 0.0.0.0
 ```
 
 Then open <http://127.0.0.1:8000> to review the pairs. Results go to `.kinlink/` inside the folder; delete it to start again.
 
-With Python, after `pip install`, run the same commands without `docker run … ghcr.io/teamscolah/kinlink:0.0.1`.
+With Python, after `pip install`, run the same commands without `docker run … ghcr.io/teamscolah/kinlink:0.0.2`.
 
 Expected result: about 380 pairs matched automatically and 150 sent to review, at 95% precision and 79% recall for the automatic matches.
 
