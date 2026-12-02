@@ -22,6 +22,7 @@ from collections.abc import AsyncIterator
 from pathlib import Path
 from typing import Any
 
+import anyio
 import uvicorn
 from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse, StreamingResponse
@@ -146,8 +147,11 @@ async def _run(app: FastAPI, options: dict[str, Any], work: Path):
         if code != 0 and not ended_with_event:
             yield json.dumps({"type": "event", "event": "error", **_exit_error(code)}) + "\n"
     finally:
-        if process is not None and process.returncode is None:
-            await _stop(process)
+        # A disconnect arrives as a cancellation, which would cancel these awaits too and leave
+        # the runner answering 429 for good.
+        with anyio.CancelScope(shield=True):
+            if process is not None and process.returncode is None:
+                await _stop(process)
         shutil.rmtree(work, ignore_errors=True)
         app.state.running = False
 
