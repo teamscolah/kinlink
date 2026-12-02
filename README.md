@@ -4,7 +4,7 @@ Find the same person across social protection programmes, even when every progra
 
 A household enrolled in a cash transfer, a school-feeding scheme and an NGO nutrition programme shows up three times, spelled three ways: `Akosua Mensah, 14/03/1978, 0244 555 018`, `MENSAH AKOSUA, 1978-03-14, +233 24 455 5018`, `akos mensa, age 46`. Kinlink reads each programme's data where it already lives, works out which records are the same person, explains why, and gives reviewers a page to confirm or reject each match.
 
-> **Status: 0.0.1, the first release.** It works end to end on realistic synthetic data. It has not yet been used on a real registry. See [Limits](#limits) before you rely on it.
+> **Status: 0.0.2.** It works end to end on realistic synthetic data. It has not yet been used on a real registry. See [Limits](#limits) before you rely on it.
 
 ## What it does
 
@@ -26,15 +26,15 @@ The [three-programmes example](examples/three-programmes) has three CSV files, o
 
 ```bash
 cd examples/three-programmes
-docker run --rm --user "$(id -u):$(id -g)" -v "$PWD:/work" ghcr.io/teamscolah/kinlink:0.0.1 link kinlink.yaml
-docker run --rm --user "$(id -u):$(id -g)" -v "$PWD:/work" ghcr.io/teamscolah/kinlink:0.0.1 evaluate kinlink.yaml --truth-column true_person_id
-docker run --rm --user "$(id -u):$(id -g)" -v "$PWD:/work" -p 127.0.0.1:8000:8000 ghcr.io/teamscolah/kinlink:0.0.1 serve kinlink.yaml --host 0.0.0.0
+docker run --rm --user "$(id -u):$(id -g)" -v "$PWD:/work" ghcr.io/teamscolah/kinlink:0.0.2 link kinlink.yaml
+docker run --rm --user "$(id -u):$(id -g)" -v "$PWD:/work" ghcr.io/teamscolah/kinlink:0.0.2 evaluate kinlink.yaml --truth-column true_person_id
+docker run --rm --user "$(id -u):$(id -g)" -v "$PWD:/work" -p 127.0.0.1:8000:8000 ghcr.io/teamscolah/kinlink:0.0.2 serve kinlink.yaml --host 0.0.0.0
 ```
 
 **With Python 3.11 or newer:**
 
 ```bash
-pip install "kinlink @ git+https://github.com/teamscolah/kinlink@v0.0.1"
+pip install "kinlink @ git+https://github.com/teamscolah/kinlink@v0.0.2"
 cd examples/three-programmes
 kinlink link kinlink.yaml
 kinlink evaluate kinlink.yaml --truth-column true_person_id
@@ -73,7 +73,7 @@ kinlink link --profile profile.json --input records.csv --output pairs.jsonl --e
 `kinlink-runner` offers the same run over HTTP for a program that runs Kinlink in a container beside it:
 
 ```bash
-docker run --rm -p 127.0.0.1:8000:8000 --entrypoint kinlink-runner ghcr.io/teamscolah/kinlink:0.0.1 --host 0.0.0.0
+docker run --rm -p 127.0.0.1:8000:8000 --entrypoint kinlink-runner ghcr.io/teamscolah/kinlink:0.0.2 --host 0.0.0.0
 ```
 
 It has no login, so keep it on `127.0.0.1` or a private network. Both are described in [docs/cli-contract.md](docs/cli-contract.md), with sample files in [contract/samples](contract/samples).
