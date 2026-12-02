@@ -122,3 +122,28 @@ def test_clusters_join_pairs_into_groups_named_by_their_smallest_id():
         "E": "E",
         "F": "E",
     }
+
+
+def test_identifiers_nobody_shares_do_not_stop_the_run(fields, records, tmp_path):
+    unique = records.copy()
+    unique["ghana_card"] = [f"GHA-{i:09d}-1" for i in range(len(unique))]
+    pairs, _ = run(fields, unique, tmp_path)
+    assert len(pairs) > 0
+
+
+def test_a_register_where_nothing_agrees_is_scored_with_standard_weights(fields, tmp_path):
+    distinct = pd.DataFrame(
+        {
+            "record_id": [f"R{i}" for i in range(6)],
+            "first_name": ["Ama", "Kofi", "Yaw", "Esi", "Kwame", "Abena"],
+            "other_names": [None] * 6,
+            "surname": ["Mensah", "Owusu", "Boateng", "Asante", "Darko", "Quaye"],
+            "date_of_birth": [f"0{i + 1}/0{i + 1}/198{i}" for i in range(6)],
+            "phone": [f"02441000{i:02d}" for i in range(6)],
+            "ghana_card": [f"GHA-00000000{i}-1" for i in range(6)],
+            "village": ["Ejisu", "Wantugu", "Tamale", "Ho", "Bawku", "Kumasi"],
+        }
+    )
+    result = link_in_parts(fields, distinct, "record_id", THRESHOLDS, work_dir=tmp_path)
+    list(result.pairs())
+    assert any("standard weights" in problem for problem in result.problems)

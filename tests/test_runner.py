@@ -1,3 +1,4 @@
+import asyncio
 import json
 from pathlib import Path
 
@@ -97,6 +98,44 @@ def test_a_disconnect_during_upload_frees_the_runner(client, monkeypatch):
     with pytest.raises(ClientDisconnect):
         client.post("/run", content=body({"profile": profile}, sample_records()))
     assert client.app.state.running is False
+
+
+def test_a_disconnect_while_streaming_frees_the_runner(monkeypatch):
+    async def endless(app, _options, _work):
+        try:
+            while True:
+                yield '{"type": "event", "event": "started"}\n'
+                await asyncio.sleep(0)
+        finally:
+            app.state.running = False
+
+    monkeypatch.setattr(runner, "_run", endless)
+    app = create_runner_app()
+    profile = json.loads((SAMPLES / "profile.json").read_text())
+    request = [{"type": "http.request", "body": body({"profile": profile}, []).encode()}]
+
+    async def receive():
+        return request.pop() if request else {"type": "http.disconnect"}
+
+    async def send(message):
+        if message["type"] == "http.response.body":
+            raise OSError("client went away")
+
+    scope = {
+        "type": "http",
+        "asgi": {"spec_version": "2.4"},
+        "method": "POST",
+        "path": "/run",
+        "headers": [],
+        "query_string": b"",
+    }
+
+    async def disconnect_then_look():
+        with pytest.raises(ClientDisconnect):
+            await asyncio.wait_for(app(scope, receive, send), timeout=5)
+        return app.state.running
+
+    assert asyncio.run(disconnect_then_look()) is False
 
 
 def test_every_column_a_field_reads_is_kept_not_only_from():

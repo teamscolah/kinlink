@@ -32,6 +32,16 @@ SOURCE = "source"
 STOP_GRACE_SECONDS = 10
 
 
+class _ClosingStreamingResponse(StreamingResponse):
+    # A client that disconnects mid-stream leaves the run's generator suspended, so its cleanup,
+    # which frees the runner, would only happen at garbage collection.
+    async def __call__(self, scope, receive, send) -> None:
+        try:
+            await super().__call__(scope, receive, send)
+        finally:
+            await self.body_iterator.aclose()
+
+
 def create_runner_app() -> FastAPI:
     app = FastAPI(title="kinlink-runner", docs_url=None, redoc_url=None)
     app.state.running = False
@@ -61,7 +71,7 @@ def create_runner_app() -> FastAPI:
             if isinstance(error, (ValueError, OSError)):
                 return JSONResponse({"message": f"bad record line: {error}"}, status_code=400)
             raise
-        return StreamingResponse(
+        return _ClosingStreamingResponse(
             _run(app, options, work), media_type="application/x-ndjson; charset=utf-8"
         )
 
