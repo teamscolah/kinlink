@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Names written in Bangla and other non-Latin scripts are compared. Before, they were dropped, so those records had no name to match on. Bangla spellings that sound alike (রহিমা/রহীমা, হোসেন/হোসাইন) share a key, and মোঃ and মোছাঃ are dropped as honorifics. A name in Bangla is not matched to the same name in Latin letters.
+
 ## 0.0.2
 
 - A register where no two records agree on an ID number or any other blocking rule, such as one just after its duplicates were merged, no longer fails to learn: rules with too few pairs are skipped, and with none left the run uses standard weights and says so in its problems.

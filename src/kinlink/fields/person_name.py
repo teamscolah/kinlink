@@ -34,7 +34,20 @@ _SPELLING_RULES = [
 ]
 
 
+_BANGLA_SAME_SOUND = str.maketrans("ষসণযঙঈঊৎ", "শশনজংইউত", "ঃঁ")
+_BANGLA_INNER_VOWELS = re.compile(r"[\u0985-\u0994\u09be-\u09cd\u09d7]|\u09af\u09bc")
+
+
+def _bangla_phonetic_key(token: str) -> str:
+    token = re.sub(r"[ডঢ]\u09bc", "র", token)
+    skeleton = _BANGLA_INNER_VOWELS.sub("", token[1:])
+    key = (token[0] + skeleton).translate(_BANGLA_SAME_SOUND)
+    return re.sub(r"(.)\1+", r"\1", key)
+
+
 def phonetic_key(token: str) -> str:
+    if re.match(r"[\u0980-\u09ff]", token):
+        return _bangla_phonetic_key(token)
     for pattern, replacement in _SPELLING_RULES:
         token = pattern.sub(replacement, token)
     if not token:
@@ -43,9 +56,19 @@ def phonetic_key(token: str) -> str:
     return re.sub(r"([a-z])\1+", r"\1", token[0] + skeleton)
 
 
+def _kept(char: str) -> bool:
+    if char.isascii():
+        return True
+    # Latin letters outside a-z were always dropped, and stored benchmarks and rules rely on it.
+    return unicodedata.category(char)[0] in "LM" and not unicodedata.name(char, "").startswith(
+        ("LATIN", "COMBINING")
+    )
+
+
 def name_tokens(text: str, rules: NameRules) -> list[str]:
-    plain = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode().lower()
-    words = re.findall(r"[a-z]+", plain)
+    decomposed = unicodedata.normalize("NFKD", text).lower()
+    plain = unicodedata.normalize("NFC", "".join(filter(_kept, decomposed)))
+    words = re.findall(r"[a-z\u0080-\U0010ffff]+", plain)
     canonical = {rules.canonical(word) for word in words if word not in rules.honorifics}
     return sorted(word for word in canonical if len(word) > 1)
 

@@ -28,3 +28,23 @@ def test_standardise_builds_comparable_columns() -> None:
     assert result.loc[0, "name__tokens"] == "kwaku mensah"
     assert result.loc[0, "name__token_list"] == ["kwaku", "mensah"]
     assert pd.isna(result.loc[1, "name__tokens"])
+
+
+def test_tokens_keep_names_in_other_scripts() -> None:
+    rules = load_name_rules([])
+    assert name_tokens("রহিমা বেগম", rules) == ["বেগম", "রহিমা"]
+    assert name_tokens("মোঃ করিম", rules) == name_tokens("মো. করিম", rules) == ["করিম"]
+    assert name_tokens("Rahima রহিমা", rules) == ["rahima", "রহিমা"]
+    assert name_tokens("২ - ।", rules) == []
+
+
+def test_tokens_ignore_how_a_letter_was_typed() -> None:
+    rules = load_name_rules([])
+    assert name_tokens("আ\u09dfেশা", rules) == name_tokens("আ\u09af\u09bcেশা", rules)
+
+
+def test_phonetic_key_absorbs_bangla_spelling_differences() -> None:
+    assert phonetic_key("রহিমা") == phonetic_key("রহীমা")
+    assert phonetic_key("হোসেন") == phonetic_key("হোসাইন")
+    assert phonetic_key("সাহানা") == phonetic_key("শাহানা")
+    assert phonetic_key("রহিমা") != phonetic_key("করিম")
