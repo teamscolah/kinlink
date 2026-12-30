@@ -35,7 +35,7 @@ def load_name_rules(languages: list[str]) -> NameRules:
     honorifics: set[str] = set()
     for language in ["base", *languages]:
         table = yaml.safe_load(
-            resources.files(__package__).joinpath(f"{language}.yaml").read_text()
+            resources.files(__package__).joinpath(f"{language}.yaml").read_text("utf-8")
         )
         honorifics.update(table.get("honorifics") or [])
         for canonical, spellings in (table.get("variants") or {}).items():
